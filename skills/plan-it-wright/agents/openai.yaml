@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan It Wright"
+  short_description: "한국어 글과 기획부터 흐름·화면 설계와 최종 제작까지"
+  default_prompt: "$plan-it-wright 이 자료를 독자가 이해하고 결정할 수 있게 다듬고, 요청한 형식의 최종 산출물까지 완성해줘."
