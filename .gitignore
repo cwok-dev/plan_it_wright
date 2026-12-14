@@ -4,3 +4,6 @@ __pycache__/
 Thumbs.db
 .venv/
 outputs/
+
+# 비공개 원문(정책·노션)은 올리지 않는다
+research/**/private/
