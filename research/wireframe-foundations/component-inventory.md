@@ -4,7 +4,7 @@
 
 - **층**은 decisions.md 「구성 요소」의 층이다: 영역 · 내비게이션 · 조작 · 입력 · 정보 표현 · 피드백 · 겹침 · 도움 · 상태(화면 상태 틀) · OS. 웹 전용은 「웹」, 앱 전용은 「앱」을 붙였다.
 - **출처**: K = KRDS, C = Carbon, S = SEED(당근), D = designsystems.surf, B = 브런치 「디자이너의 학습」(나미), A = Apple HIG · Material 3 검색, ⊕ = 출처에는 부품으로 없지만 와이어를 그리려면 필요해서 Claude가 더한 것.
-- 이 목록은 부품 종류의 목록이다. 피그마에 만든 부품의 값은 토큰 파일 `tokens/`에 있다.
+- 이 목록은 부품 종류의 목록이다. 피그마에 만든 부품의 값은 토큰 파일 `skills/plan-it-wright/assets/wireframe-kit/`에 있다.
 
 ## 팝업 기준 (W18)
 

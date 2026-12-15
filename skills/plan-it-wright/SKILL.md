@@ -23,7 +23,7 @@ description: 한국어 글과 기획서를 퇴고하고, 사용자 흐름·PPT �
 | 제안서·기획서 | [기획](references/planning.md) | 문제, 근거, 선택지, 범위, 검증 |
 | 사용자 흐름·업무 절차 | [플로우차트](references/flowcharts.md) | 조건, 책임 주체, 예외, 종료 |
 | 발표 자료·PPT 뼈대 | [슬라이드](references/slides.md) | 장표별 주장, 그리드, 읽기 순서 |
-| 화면·GUI 설계 | [와이어프레임](references/wireframes.md) | 과업, 구조, 상태, 복구 |
+| 화면·GUI 설계 | [와이어프레임](references/wireframes.md), [부품 목록](references/wireframe-parts.md) | 장, 부품, 상태, 흐름 |
 | 최종 파일·클릭 프로토타입 | [제작과 검수](references/production.md) | 스타일 적용, 상호작용, 확인, 전달 |
 
 여러 산출물을 연결할 때는 [통합 예제](references/worked-example.md)를 참고한다. 예제의 기능·문구·장표 수를 다른 프로젝트에 그대로 강요하지 않는다.
