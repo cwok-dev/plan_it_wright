@@ -1,0 +1,3825 @@
+{
+  "page": "7 피드백 · 도움",
+  "count": 17,
+  "components": [
+    {
+      "type": "COMPONENT_SET",
+      "name": "Banner, page",
+      "id": "11:32",
+      "desc": "페이지 배너 — 페이지 맨 위에서 그 페이지 전체의 상태를 알린다(제재됨, 검토 중, 기능 안내) / 가르는 기준: Callout은 본문 속 국지 메시지, System banner는 서비스 전체 공지다",
+      "props": {
+        "Tone": {
+          "type": "VARIANT",
+          "def": "Neutral",
+          "opts": [
+            "Neutral",
+            "Point",
+            "Danger"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "t": "COMPONENT",
+          "n": "Tone=Neutral",
+          "w": 360,
+          "h": 62,
+          "var": {
+            "itemSpacing": "space/8",
+            "paddingLeft": "space/16",
+            "paddingTop": "space/12",
+            "paddingRight": "space/16",
+            "paddingBottom": "space/12"
+          },
+          "lay": {
+            "m": "HORIZONTAL",
+            "pad": [
+              12,
+              16,
+              12,
+              16
+            ],
+            "gap": 8,
+            "main": "MIN",
+            "cross": "MIN",
+            "sz": [
+              "FIXED",
+              "HUG"
+            ]
+          },
+          "fill": [
+            "$bg/muted"
+          ],
+          "ch": [
+            {
+              "t": "INSTANCE",
+              "n": "Icon/Line/Info",
+              "w": 20,
+              "h": 20,
+              "var": {
+                "width": "icon-size/md",
+                "height": "icon-size/md"
+              },
+              "sz": [
+                "FIXED",
+                "FIXED"
+              ],
+              "of": "Icon/Line/Info"
+            },
+            {
+              "t": "FRAME",
+              "n": "frame",
+              "w": 300,
+              "h": 38,
+              "var": {
+                "itemSpacing": "space/2"
+              },
+              "lay": {
+                "m": "VERTICAL",
+                "pad": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "gap": 2,
+                "main": "MIN",
+                "cross": "MIN",
+                "sz": [
+                  "FILL",
+                  "HUG"
+                ]
+              },
+              "ch": [
+                {
+                  "t": "TEXT",
+                  "n": "서류를 검토하고 있습니다",
+                  "w": 300,
+                  "h": 20,
+                  "sz": [
+                    "FILL",
+                    "HUG"
+                  ],
+                  "fill": [
+                    "$text/primary"
+                  ],
+                  "txt": "서류를 검토하고 있습니다",
+                  "ts": "Body 2/SemiBold"
+                },
+                {
+                  "t": "TEXT",
+                  "n": "결과는 영업일 기준 2일 안에 알림으로 알려",
+                  "w": 300,
+                  "h": 16,
+                  "sz": [
+                    "FILL",
+                    "HUG"
+                  ],
+                  "fill": [
+                    "$text/secondary"
+                  ],
+                  "txt": "결과는 영업일 기준 2일 안에 알림으로 알려 드립니다.",
+                  "ts": "Caption/Regular"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "COMPONENT",
+          "n": "Tone=Point",
+          "w": 360,
+          "h": 62,
+          "var": {
+            "itemSpacing": "space/8",
+            "paddingLeft": "space/16",
+            "paddingTop": "space/12",
+            "paddingRight": "space/16",
+            "paddingBottom": "space/12"
+          },
+          "lay": {
+            "m": "HORIZONTAL",
+            "pad": [
+              12,
+              16,
+              12,
+              16
+            ],
+            "gap": 8,
+            "main": "MIN",
+            "cross": "MIN",
+            "sz": [
+              "FIXED",
+              "HUG"
+            ]
+          },
+          "fill": [
+            "$bg/point-subtle"
+          ],
+          "ch": [
+            {
+              "t": "INSTANCE",
+              "n": "Icon/Line/Info",
+              "w": 20,
+              "h": 20,
+              "var": {
+                "width": "icon-size/md",
+                "height": "icon-size/md"
+              },
+              "sz": [
+                "FIXED",
+                "FIXED"
+              ],
+              "of": "Icon/Line/Info"
+            },
+            {
+              "t": "FRAME",
+              "n": "frame",
+              "w": 300,
+              "h": 38,
+              "var": {
+                "itemSpacing": "space/2"
+              },
+              "lay": {
+                "m": "VERTICAL",
+                "pad": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "gap": 2,
+                "main": "MIN",
+                "cross": "MIN",
+                "sz": [
+                  "FILL",
+                  "HUG"
+                ]
+              },
+              "ch": [
+                {
+                  "t": "TEXT",
+                  "n": "새 기능: 일정 공유",
+                  "w": 300,
+                  "h": 20,
+                  "sz": [
+                    "FILL",
+                    "HUG"
+                  ],
+                  "fill": [
+                    "$text/primary"
+                  ],
+                  "txt": "새 기능: 일정 공유",
+                  "ts": "Body 2/SemiBold"
+                },
+                {
+                  "t": "TEXT",
+                  "n": "가족과 일정을 함께 볼 수 있습니다.",
+                  "w": 300,
+                  "h": 16,
+                  "sz": [
+                    "FILL",
+                    "HUG"
+                  ],
+                  "fill": [
+                    "$text/secondary"
+                  ],
+                  "txt": "가족과 일정을 함께 볼 수 있습니다.",
+                  "ts": "Caption/Regular"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "COMPONENT",
+          "n": "Tone=Danger",
+          "w": 360,
+          "h": 62,
+          "var": {
+            "itemSpacing": "space/8",
+            "paddingLeft": "space/16",
+            "paddingTop": "space/12",
+            "paddingRight": "space/16",
+            "paddingBottom": "space/12"
+          },
+          "lay": {
+            "m": "HORIZONTAL",
+            "pad": [
+              12,
+              16,
+              12,
+              16
+            ],
+            "gap": 8,
+            "main": "MIN",
+            "cross": "MIN",
+            "sz": [
+              "FIXED",
+              "HUG"
+            ]
+          },
+          "fill": [
+            "$bg/point-subtle"
+          ],
+          "ch": [
+            {
+              "t": "INSTANCE",
+              "n": "Icon/Line/Warning",
+              "w": 20,
+              "h": 20,
+              "var": {
+                "width": "icon-size/md",
+                "height": "icon-size/md"
+              },
+              "sz": [
+                "FIXED",
+                "FIXED"
+              ],
+              "of": "Icon/Line/Warning"
+            },
+            {
+              "t": "FRAME",
+              "n": "frame",
+              "w": 300,
+              "h": 38,
+              "var": {
+                "itemSpacing": "space/2"
+              },
+              "lay": {
+                "m": "VERTICAL",
+                "pad": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "gap": 2,
+                "main": "MIN",
+                "cross": "MIN",
+                "sz": [
+                  "FILL",
+                  "HUG"
+                ]
+              },
+              "ch": [
+                {
+                  "t": "TEXT",
+                  "n": "이용이 제한된 계정입니다",
+                  "w": 300,
+                  "h": 20,
+                  "sz": [
+                    "FILL",
+                    "HUG"
+                  ],
+                  "fill": [
+                    "$text/primary"
+                  ],
+                  "txt": "이용이 제한된 계정입니다",
+                  "ts": "Body 2/SemiBold"
+                },
+                {
+                  "t": "TEXT",
+                  "n": "운영 정책 위반으로 12월 21일까지 글을 ",
+                  "w": 300,
+                  "h": 16,
+                  "sz": [
+                    "FILL",
+                    "HUG"
+                  ],
+                  "fill": [
+                    "$text/secondary"
+                  ],
+                  "txt": "운영 정책 위반으로 12월 21일까지 글을 쓸 수 없습니다.",
+                  "ts": "Caption/Regular"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "COMPONENT",
+      "name": "Banner, system",
+      "id": "11:39",
+      "desc": "긴급 공지 — 서비스 전체에 걸친 긴급 공지(장애, 점검 예고)를 상단 전체 폭으로 보인다 / 가르는 기준: 닫기가 없고 한 번에 하나만 둔다",
+      "tree": {
+        "t": "COMPONENT",
+        "n": "Banner, system",
+        "w": 360,
+        "h": 52,
+        "var": {
+          "itemSpacing": "space/8",
+          "paddingLeft": "space/16",
+          "paddingRight": "space/16"
+        },
+        "lay": {
+          "m": "HORIZONTAL",
+          "pad": [
+            10,
+            16,
+            10,
+            16
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "CENTER",
+          "sz": [
+            "FIXED",
+            "HUG"
+          ]
+        },
+        "fill": [
+          "$bg/inverse"
+        ],
+        "ch": [
+          {
+            "t": "INSTANCE",
+            "n": "Icon/Line/Warning",
+            "w": 20,
+            "h": 20,
+            "var": {
+              "width": "icon-size/md",
+              "height": "icon-size/md"
+            },
+            "sz": [
+              "FIXED",
+              "FIXED"
+            ],
+            "of": "Icon/Line/Warning"
+          },
+          {
+            "t": "TEXT",
+            "n": "12월 20일(토) 02:00~06:00 서",
+            "w": 300,
+            "h": 32,
+            "sz": [
+              "FILL",
+              "HUG"
+            ],
+            "fill": [
+              "$text/inverse"
+            ],
+            "txt": "12월 20일(토) 02:00~06:00 서비스 점검으로 이용할 수 없습니다.",
+            "ts": "Caption/Medium"
+          }
+        ]
+      }
+    },
+    {
+      "type": "COMPONENT_SET",
+      "name": "Callout",
+      "id": "11:69",
+      "desc": "콜아웃 — 본문 흐름 속에 팁·주의를 강조한 상자. 보기만 / 눌러서 이동 / 닫기 / 가르는 기준: Page banner는 상단 전체 폭, Inline message는 입력 칸에 붙는다",
+      "props": {
+        "Type": {
+          "type": "VARIANT",
+          "def": "Static",
+          "opts": [
+            "Static",
+            "Link",
+            "Dismissible"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "t": "COMPONENT",
+          "n": "Type=Static",
+          "w": 328,
+          "h": 66,
+          "var": {
+            "itemSpacing": "space/8",
+            "paddingLeft": "space/16",
+            "paddingTop": "space/12",
+            "paddingRight": "space/12",
+            "paddingBottom": "space/12",
+            "topLeftRadius": "radius/8",
+            "topRightRadius": "radius/8",
+            "bottomLeftRadius": "radius/8",
+            "bottomRightRadius": "radius/8"
+          },
+          "lay": {
+            "m": "HORIZONTAL",
+            "pad": [
+              12,
+              12,
+              12,
+              16
+            ],
+            "gap": 8,
+            "main": "MIN",
+            "cross": "CENTER",
+            "sz": [
+              "FIXED",
+              "HUG"
+            ]
+          },
+          "r": 8,
+          "fill": [
+            "$bg/subtle"
+          ],
+          "stroke": [
+            "$border/default"
+          ],
+          "sw": 1,
+          "ch": [
+            {
+              "t": "INSTANCE",
+              "n": "Icon/Line/Info",
+              "w": 20,
+              "h": 20,
+              "var": {
+                "width": "icon-size/md",
+                "height": "icon-size/md"
+              },
+              "sz": [
+                "FIXED",
+                "FIXED"
+              ],
+              "of": "Icon/Line/Info"
+            },
+            {
+              "t": "TEXT",
+              "n": "주소를 정확히 입력하면 배송이 하루 빨라질 ",
+              "w": 270,
+              "h": 40,
+              "sz": [
+                "FILL",
+                "HUG"
+              ],
+              "fill": [
+                "$text/primary"
+              ],
+              "txt": "주소를 정확히 입력하면 배송이 하루 빨라질 수 있어요.",
+              "ts": "Body 2/Regular"
+            }
+          ]
+        },
+        {
+          "t": "COMPONENT",
+          "n": "Type=Link",
+          "w": 328,
+          "h": 66,
+          "var": {
+            "itemSpacing": "space/8",
+            "paddingLeft": "space/16",
+            "paddingTop": "space/12",
+            "paddingRight": "space/12",
+            "paddingBottom": "space/12",
+            "topLeftRadius": "radius/8",
+            "topRightRadius": "radius/8",
+            "bottomLeftRadius": "radius/8",
+            "bottomRightRadius": "radius/8"
+          },
+          "lay": {
+            "m": "HORIZONTAL",
+            "pad": [
+              12,
+              12,
+              12,
+              16
+            ],
+            "gap": 8,
+            "main": "MIN",
+            "cross": "CENTER",
+            "sz": [
+              "FIXED",
+              "HUG"
+            ]
+          },
+          "r": 8,
+          "fill": [
+            "$bg/subtle"
+          ],
+          "stroke": [
+            "$border/default"
+          ],
+          "sw": 1,
+          "ch": [
+            {
+              "t": "INSTANCE",
+              "n": "Icon/Line/Info",
+              "w": 20,
+              "h": 20,
+              "var": {
+                "width": "icon-size/md",
+                "height": "icon-size/md"
+              },
+              "sz": [
+                "FIXED",
+                "FIXED"
+              ],
+              "of": "Icon/Line/Info"
+            },
+            {
+              "t": "TEXT",
+              "n": "주소를 정확히 입력하면 배송이 하루 빨라질 ",
+              "w": 246,
+              "h": 40,
+              "sz": [
+                "FILL",
+                "HUG"
+              ],
+              "fill": [
+                "$text/primary"
+              ],
+              "txt": "주소를 정확히 입력하면 배송이 하루 빨라질 수 있어요.",
+              "ts": "Body 2/Regular"
+            },
+            {
+              "t": "INSTANCE",
+              "n": "Icon/Line/Chevron Right",
+              "w": 16,
+              "h": 16,
+              "var": {
+                "width": "icon-size/sm",
+                "height": "icon-size/sm"
+              },
+              "sz": [
+                "FIXED",
+                "FIXED"
+              ],
+              "of": "Icon/Line/Chevron Right"
+            }
+          ]
+        },
+        {
+          "t": "COMPONENT",
+          "n": "Type=Dismissible",
+          "w": 328,
+          "h": 66,
+          "var": {
+            "itemSpacing": "space/8",
+            "paddingLeft": "space/16",
+            "paddingTop": "space/12",
+            "paddingRight": "space/12",
+            "paddingBottom": "space/12",
+            "topLeftRadius": "radius/8",
+            "topRightRadius": "radius/8",
+            "bottomLeftRadius": "radius/8",
+            "bottomRightRadius": "radius/8"
+          },
+          "lay": {
+            "m": "HORIZONTAL",
+            "pad": [
+              12,
+              12,
+              12,
+              16
+            ],
+            "gap": 8,
+            "main": "MIN",
+            "cross": "CENTER",
+            "sz": [
+              "FIXED",
+              "HUG"
+            ]
+          },
+          "r": 8,
+          "fill": [
+            "$bg/subtle"
+          ],
+          "stroke": [
+            "$border/default"
+          ],
+          "sw": 1,
+          "ch": [
+            {
+              "t": "INSTANCE",
+              "n": "Icon/Line/Info",
+              "w": 20,
+              "h": 20,
+              "var": {
+                "width": "icon-size/md",
+                "height": "icon-size/md"
+              },
+              "sz": [
+                "FIXED",
+                "FIXED"
+              ],
+              "of": "Icon/Line/Info"
+            },
+            {
+              "t": "TEXT",
+              "n": "주소를 정확히 입력하면 배송이 하루 빨라질 ",
+              "w": 246,
+              "h": 40,
+              "sz": [
+                "FILL",
+                "HUG"
+              ],
+              "fill": [
+                "$text/primary"
+              ],
+              "txt": "주소를 정확히 입력하면 배송이 하루 빨라질 수 있어요.",
+              "ts": "Body 2/Regular"
+            },
+            {
+              "t": "INSTANCE",
+              "n": "Icon/Line/Close",
+              "w": 16,
+              "h": 16,
+              "var": {
+                "width": "icon-size/sm",
+                "height": "icon-size/sm"
+              },
+              "sz": [
+                "FIXED",
+                "FIXED"
+              ],
+              "of": "Icon/Line/Close"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "COMPONENT",
+      "name": "Error message",
+      "id": "11:76",
+      "desc": "오류 문구 — 입력 칸 바로 아래에 그 칸의 오류를 알린다 / 가르는 기준: 화면 전체 실패는 Error state",
+      "tree": {
+        "t": "COMPONENT",
+        "n": "Error message",
+        "w": 178,
+        "h": 16,
+        "var": {
+          "itemSpacing": "space/4"
+        },
+        "lay": {
+          "m": "HORIZONTAL",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gap": 4,
+          "main": "MIN",
+          "cross": "CENTER",
+          "sz": [
+            "HUG",
+            "HUG"
+          ]
+        },
+        "ch": [
+          {
+            "t": "INSTANCE",
+            "n": "Icon/Line/Warning",
+            "w": 16,
+            "h": 16,
+            "var": {
+              "width": "icon-size/sm",
+              "height": "icon-size/sm"
+            },
+            "sz": [
+              "FIXED",
+              "FIXED"
+            ],
+            "of": "Icon/Line/Warning"
+          },
+          {
+            "t": "TEXT",
+            "n": "휴대폰 번호 11자리를 입력하세요.",
+            "w": 158,
+            "h": 16,
+            "sz": [
+              "HUG",
+              "HUG"
+            ],
+            "fill": [
+              "$text/danger"
+            ],
+            "txt": "휴대폰 번호 11자리를 입력하세요.",
+            "ts": "Caption/Regular"
+          }
+        ]
+      }
+    },
+    {
+      "type": "COMPONENT",
+      "name": "Infinite scroll loader",
+      "id": "11:84",
+      "desc": "이어 불러오기 표시 — 목록 끝에 닿으면 저절로 다음 묶음을 불러오며 아래에 로딩을 보인다 / 가르는 기준: Load more는 눌러야 불러온다",
+      "tree": {
+        "t": "COMPONENT",
+        "n": "Infinite scroll loader",
+        "w": 360,
+        "h": 52,
+        "var": {
+          "itemSpacing": "space/8",
+          "paddingLeft": "space/0",
+          "paddingTop": "space/16",
+          "paddingRight": "space/0",
+          "paddingBottom": "space/16"
+        },
+        "lay": {
+          "m": "HORIZONTAL",
+          "pad": [
+            16,
+            0,
+            16,
+            0
+          ],
+          "gap": 8,
+          "main": "CENTER",
+          "cross": "CENTER",
+          "sz": [
+            "FIXED",
+            "HUG"
+          ]
+        },
+        "ch": [
+          {
+            "t": "FRAME",
+            "n": "Spinner",
+            "w": 20,
+            "h": 20,
+            "sz": [
+              "FIXED",
+              "FIXED"
+            ],
+            "ch": [
+              {
+                "t": "ELLIPSE",
+                "n": "Ellipse",
+                "w": 20,
+                "h": 20,
+                "x": 0,
+                "y": 0,
+                "fill": [
+                  "$bg/strong"
+                ]
+              },
+              {
+                "t": "ELLIPSE",
+                "n": "Ellipse",
+                "w": 20,
+                "h": 20,
+                "x": 0,
+                "y": 0,
+                "fill": [
+                  "$icon/default"
+                ]
+              }
+            ]
+          },
+          {
+            "t": "TEXT",
+            "n": "불러오는 중",
+            "w": 55,
+            "h": 16,
+            "sz": [
+              "HUG",
+              "HUG"
+            ],
+            "fill": [
+              "$text/tertiary"
+            ],
+            "txt": "불러오는 중",
+            "ts": "Caption/Regular"
+          }
+        ]
+      }
+    },
+    {
+      "type": "COMPONENT_SET",
+      "name": "Inline loading",
+      "id": "11:108",
+      "desc": "제자리 로딩 — 버튼·입력 칸 하나가 처리 중임을 그 자리에 보인다 → 완료·실패 / 가르는 기준: 화면 전체면 Loading, full-screen",
+      "props": {
+        "State": {
+          "type": "VARIANT",
+          "def": "Loading",
+          "opts": [
+            "Loading",
+            "Done",
+            "Failed"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "t": "COMPONENT",
+          "n": "State=Loading",
+          "w": 96,
+          "h": 44,
+          "var": {
+            "itemSpacing": "space/8",
+            "paddingLeft": "space/16",
+            "paddingTop": "space/0",
+            "paddingRight": "space/16",
+            "paddingBottom": "space/0",
+            "topLeftRadius": "radius/8",
+            "topRightRadius": "radius/8",
+            "bottomLeftRadius": "radius/8",
+            "bottomRightRadius": "radius/8"
+          },
+          "lay": {
+            "m": "HORIZONTAL",
+            "pad": [
+              0,
+              16,
+              0,
+              16
+            ],
+            "gap": 8,
+            "main": "MIN",
+            "cross": "CENTER",
+            "sz": [
+              "HUG",
+              "FIXED"
+            ]
+          },
+          "r": 8,
+          "fill": [
+            "$bg/disabled"
+          ],
+          "ch": [
+            {
+              "t": "FRAME",
+              "n": "Spinner",
+              "w": 16,
+              "h": 16,
+              "sz": [
+                "FIXED",
+                "FIXED"
+              ],
+              "ch": [
+                {
+                  "t": "ELLIPSE",
+                  "n": "Ellipse",
+                  "w": 16,
+                  "h": 16,
+                  "x": 0,
+                  "y": 0,
+                  "fill": [
+                    "$bg/strong"
+                  ]
+                },
+                {
+                  "t": "ELLIPSE",
+                  "n": "Ellipse",
+                  "w": 16,
+                  "h": 16,
+                  "x": 0,
+                  "y": 0,
+                  "fill": [
+                    "$icon/subtle"
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "TEXT",
+              "n": "저장 중",
+              "w": 40,
+              "h": 20,
+              "sz": [
+                "HUG",
+                "HUG"
+              ],
+              "fill": [
+                "$text/disabled"
+              ],
+              "txt": "저장 중",
+              "ts": "Body 2/SemiBold"
+            }
+          ]
+        },
+        {
+          "t": "COMPONENT",
+          "n": "State=Done",
+          "w": 97,
+          "h": 44,
+          "var": {
+            "itemSpacing": "space/4"
+          },
+          "lay": {
+            "m": "HORIZONTAL",
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "gap": 4,
+            "main": "MIN",
+            "cross": "CENTER",
+            "sz": [
+              "HUG",
+              "FIXED"
+            ]
+          },
+          "ch": [
+            {
+              "t": "INSTANCE",
+              "n": "Icon/Line/Check",
+              "w": 20,
+              "h": 20,
+              "var": {
+                "width": "icon-size/md",
+                "height": "icon-size/md"
+              },
+              "sz": [
+                "FIXED",
+                "FIXED"
+              ],
+              "of": "Icon/Line/Check"
+            },
+            {
+              "t": "TEXT",
+              "n": "저장했습니다",
+              "w": 73,
+              "h": 20,
+              "sz": [
+                "HUG",
+                "HUG"
+              ],
+              "fill": [
+                "$text/point"
+              ],
+              "txt": "저장했습니다",
+              "ts": "Body 2/SemiBold"
+            }
+          ]
+        },
+        {
+          "t": "COMPONENT",
+          "n": "State=Failed",
+          "w": 200,
+          "h": 44,
+          "var": {
+            "itemSpacing": "space/4"
+          },
+          "lay": {
+            "m": "HORIZONTAL",
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "gap": 4,
+            "main": "MIN",
+            "cross": "CENTER",
+            "sz": [
+              "HUG",
+              "FIXED"
+            ]
+          },
+          "ch": [
+            {
+              "t": "INSTANCE",
+              "n": "Icon/Line/Warning",
+              "w": 20,
+              "h": 20,
+              "var": {
+                "width": "icon-size/md",
+                "height": "icon-size/md"
+              },
+              "sz": [
+                "FIXED",
+                "FIXED"
+              ],
+              "of": "Icon/Line/Warning"
+            },
+            {
+              "t": "TEXT",
+              "n": "저장하지 못했습니다 ·",
+              "w": 120,
+              "h": 20,
+              "sz": [
+                "HUG",
+                "HUG"
+              ],
+              "fill": [
+                "$text/danger"
+              ],
+              "txt": "저장하지 못했습니다 ·",
+              "ts": "Body 2/Regular"
+            },
+            {
+              "t": "TEXT",
+              "n": "다시 시도",
+              "w": 52,
+              "h": 20,
+              "sz": [
+                "HUG",
+                "HUG"
+              ],
+              "fill": [
+                "$text/primary"
+              ],
+              "txt": "다시 시도",
+              "ts": "Body 2/SemiBold"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "COMPONENT_SET",
+      "name": "Notification badge",
+      "id": "11:128",
+      "desc": "알림 배지 — 아이콘·탭 위의 점 또는 숫자로 새 소식·안 읽은 수를 알린다 / 가르는 기준: Badge는 상태 라벨이다",
+      "props": {
+        "Type": {
+          "type": "VARIANT",
+          "def": "Dot",
+          "opts": [
+            "Dot",
+            "Count",
+            "Overflow"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "t": "COMPONENT",
+          "n": "Type=Dot",
+          "w": 28,
+          "h": 28,
+          "ch": [
+            {
+              "t": "INSTANCE",
+              "n": "Icon/Line/Bell",
+              "w": 24,
+              "h": 24,
+              "x": 0,
+              "y": 4,
+              "var": {
+                "width": "icon-size/lg",
+                "height": "icon-size/lg"
+              },
+              "of": "Icon/Line/Bell"
+            },
+            {
+              "t": "RECTANGLE",
+              "n": "Rectangle",
+              "w": 8,
+              "h": 8,
+              "x": 18,
+              "y": 2,
+              "var": {
+                "topLeftRadius": "radius/full",
+                "topRightRadius": "radius/full",
+                "bottomLeftRadius": "radius/full",
+                "bottomRightRadius": "radius/full"
+              },
+              "r": 999,
+              "fill": [
+                "$bg/point"
+              ],
+              "stroke": [
+                "$bg/page"
+              ],
+              "sw": 1.5
+            }
+          ]
+        },
+        {
+          "t": "COMPONENT",
+          "n": "Type=Count",
+          "w": 36,
+          "h": 28,
+          "ch": [
+            {
+              "t": "INSTANCE",
+              "n": "Icon/Line/Bell",
+              "w": 24,
+              "h": 24,
+              "x": 0,
+              "y": 4,
+              "var": {
+                "width": "icon-size/lg",
+                "height": "icon-size/lg"
+              },
+              "of": "Icon/Line/Bell"
+            },
+            {
+              "t": "FRAME",
+              "n": "frame",
+              "w": 18,
+              "h": 16,
+              "x": 14,
+              "y": 0,
+              "var": {
+                "paddingTop": "space/0",
+                "paddingBottom": "space/0",
+                "topLeftRadius": "radius/full",
+                "topRightRadius": "radius/full",
+                "bottomLeftRadius": "radius/full",
+                "bottomRightRadius": "radius/full"
+              },
+              "lay": {
+                "m": "HORIZONTAL",
+                "pad": [
+                  0,
+                  5,
+                  0,
+                  5
+                ],
+                "gap": 0,
+                "main": "MIN",
+                "cross": "CENTER",
+                "sz": [
+                  "HUG",
+                  "FIXED"
+                ]
+              },
+              "r": 999,
+              "fill": [
+                "$bg/point"
+              ],
+              "ch": [
+                {
+                  "t": "TEXT",
+                  "n": "3",
+                  "w": 8,
+                  "h": 16,
+                  "sz": [
+                    "HUG",
+                    "HUG"
+                  ],
+                  "fill": [
+                    "$text/inverse"
+                  ],
+                  "txt": "3",
+                  "ts": "Caption/Medium"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "COMPONENT",
+          "n": "Type=Overflow",
+          "w": 36,
+          "h": 28,
+          "ch": [
+            {
+              "t": "INSTANCE",
+              "n": "Icon/Line/Bell",
+              "w": 24,
+              "h": 24,
+              "x": 0,
+              "y": 4,
+              "var": {
+                "width": "icon-size/lg",
+                "height": "icon-size/lg"
+              },
+              "of": "Icon/Line/Bell"
+            },
+            {
+              "t": "FRAME",
+              "n": "frame",
+              "w": 33,
+              "h": 16,
+              "x": 14,
+              "y": 0,
+              "var": {
+                "paddingTop": "space/0",
+                "paddingBottom": "space/0",
+                "topLeftRadius": "radius/full",
+                "topRightRadius": "radius/full",
+                "bottomLeftRadius": "radius/full",
+                "bottomRightRadius": "radius/full"
+              },
+              "lay": {
+                "m": "HORIZONTAL",
+                "pad": [
+                  0,
+                  5,
+                  0,
+                  5
+                ],
+                "gap": 0,
+                "main": "MIN",
+                "cross": "CENTER",
+                "sz": [
+                  "HUG",
+                  "FIXED"
+                ]
+              },
+              "r": 999,
+              "fill": [
+                "$bg/point"
+              ],
+              "ch": [
+                {
+                  "t": "TEXT",
+                  "n": "99+",
+                  "w": 23,
+                  "h": 16,
+                  "sz": [
+                    "HUG",
+                    "HUG"
+                  ],
+                  "fill": [
+                    "$text/inverse"
+                  ],
+                  "txt": "99+",
+                  "ts": "Caption/Medium"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "COMPONENT_SET",
+      "name": "Progress bar",
+      "id": "11:143",
+      "desc": "진행 막대 — 진행 정도를 막대로 보인다(업로드 %). 끝을 모르는 변형도 있다 / 가르는 기준: 단계 위치는 Step indicator",
+      "props": {
+        "Type": {
+          "type": "VARIANT",
+          "def": "Determinate",
+          "opts": [
+            "Determinate",
+            "Indeterminate"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "t": "COMPONENT",
+          "n": "Type=Determinate",
+          "w": 328,
+          "h": 34,
+          "var": {
+            "itemSpacing": "space/8"
+          },
+          "lay": {
+            "m": "VERTICAL",
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "gap": 8,
+            "main": "MIN",
+            "cross": "MIN",
+            "sz": [
+              "FIXED",
+              "HUG"
+            ]
+          },
+          "ch": [
+            {
+              "t": "FRAME",
+              "n": "frame",
+              "w": 328,
+              "h": 20,
+              "lay": {
+                "m": "HORIZONTAL",
+                "pad": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "gap": 0,
+                "main": "SPACE_BETWEEN",
+                "cross": "MIN",
+                "sz": [
+                  "FIXED",
+                  "HUG"
+                ]
+              },
+              "ch": [
+                {
+                  "t": "TEXT",
+                  "n": "사진 올리는 중",
+                  "w": 80,
+                  "h": 20,
+                  "sz": [
+                    "HUG",
+                    "HUG"
+                  ],
+                  "fill": [
+                    "$text/primary"
+                  ],
+                  "txt": "사진 올리는 중",
+                  "ts": "Body 2/Regular"
+                },
+                {
+                  "t": "TEXT",
+                  "n": "62%",
+                  "w": 31,
+                  "h": 20,
+                  "sz": [
+                    "HUG",
+                    "HUG"
+                  ],
+                  "fill": [
+                    "$text/primary"
+                  ],
+                  "txt": "62%",
+                  "ts": "Body 2/SemiBold"
+                }
+              ]
+            },
+            {
+              "t": "FRAME",
+              "n": "frame",
+              "w": 328,
+              "h": 6,
+              "var": {
+                "topLeftRadius": "radius/full",
+                "topRightRadius": "radius/full",
+                "bottomLeftRadius": "radius/full",
+                "bottomRightRadius": "radius/full"
+              },
+              "lay": {
+                "m": "HORIZONTAL",
+                "pad": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "gap": 0,
+                "main": "MIN",
+                "cross": "MIN",
+                "sz": [
+                  "FIXED",
+                  "FIXED"
+                ]
+              },
+              "r": 999,
+              "fill": [
+                "$bg/muted"
+              ],
+              "ch": [
+                {
+                  "t": "RECTANGLE",
+                  "n": "Rectangle",
+                  "w": 203,
+                  "h": 6,
+                  "var": {
+                    "topLeftRadius": "radius/full",
+                    "topRightRadius": "radius/full",
+                    "bottomLeftRadius": "radius/full",
+                    "bottomRightRadius": "radius/full"
+                  },
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ],
+                  "r": 999,
+                  "fill": [
+                    "$bg/point"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "COMPONENT",
+          "n": "Type=Indeterminate",
+          "w": 328,
+          "h": 34,
+          "var": {
+            "itemSpacing": "space/8"
+          },
+          "lay": {
+            "m": "VERTICAL",
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "gap": 8,
+            "main": "MIN",
+            "cross": "MIN",
+            "sz": [
+              "FIXED",
+              "HUG"
+            ]
+          },
+          "ch": [
+            {
+              "t": "TEXT",
+              "n": "파일 확인 중",
+              "w": 68,
+              "h": 20,
+              "sz": [
+                "HUG",
+                "HUG"
+              ],
+              "fill": [
+                "$text/primary"
+              ],
+              "txt": "파일 확인 중",
+              "ts": "Body 2/Regular"
+            },
+            {
+              "t": "FRAME",
+              "n": "Track",
+              "w": 328,
+              "h": 6,
+              "var": {
+                "topLeftRadius": "radius/full",
+                "topRightRadius": "radius/full",
+                "bottomLeftRadius": "radius/full",
+                "bottomRightRadius": "radius/full"
+              },
+              "sz": [
+                "FIXED",
+                "FIXED"
+              ],
+              "r": 999,
+              "fill": [
+                "$bg/muted"
+              ],
+              "ch": [
+                {
+                  "t": "RECTANGLE",
+                  "n": "Rectangle",
+                  "w": 96,
+                  "h": 6,
+                  "x": 120,
+                  "y": 0,
+                  "var": {
+                    "topLeftRadius": "radius/full",
+                    "topRightRadius": "radius/full",
+                    "bottomLeftRadius": "radius/full",
+                    "bottomRightRadius": "radius/full"
+                  },
+                  "r": 999,
+                  "fill": [
+                    "$bg/point"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "COMPONENT",
+      "name": "Pull to refresh",
+      "id": "11:165",
+      "desc": "당겨서 새로고침 — 목록 맨 위에서 당겨 새로 불러오며 위에 로딩을 보인다 / 가르는 기준: —",
+      "tree": {
+        "t": "COMPONENT",
+        "n": "Pull to refresh",
+        "w": 360,
+        "h": 294,
+        "lay": {
+          "m": "VERTICAL",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gap": 0,
+          "main": "MIN",
+          "cross": "MIN",
+          "sz": [
+            "FIXED",
+            "HUG"
+          ]
+        },
+        "fill": [
+          "$bg/page"
+        ],
+        "ch": [
+          {
+            "t": "FRAME",
+            "n": "frame",
+            "w": 360,
+            "h": 78,
+            "var": {
+              "paddingLeft": "space/0",
+              "paddingTop": "space/16",
+              "paddingRight": "space/0",
+              "paddingBottom": "space/16"
+            },
+            "lay": {
+              "m": "VERTICAL",
+              "pad": [
+                16,
+                0,
+                16,
+                0
+              ],
+              "gap": 6,
+              "main": "MIN",
+              "cross": "CENTER",
+              "sz": [
+                "FIXED",
+                "HUG"
+              ]
+            },
+            "fill": [
+              "$bg/subtle"
+            ],
+            "ch": [
+              {
+                "t": "FRAME",
+                "n": "Spinner",
+                "w": 24,
+                "h": 24,
+                "sz": [
+                  "FIXED",
+                  "FIXED"
+                ],
+                "ch": [
+                  {
+                    "t": "ELLIPSE",
+                    "n": "Ellipse",
+                    "w": 24,
+                    "h": 24,
+                    "x": 0,
+                    "y": 0,
+                    "fill": [
+                      "$bg/strong"
+                    ]
+                  },
+                  {
+                    "t": "ELLIPSE",
+                    "n": "Ellipse",
+                    "w": 24,
+                    "h": 24,
+                    "x": 0,
+                    "y": 0,
+                    "fill": [
+                      "$icon/default"
+                    ]
+                  }
+                ]
+              },
+              {
+                "t": "TEXT",
+                "n": "새로고침 중",
+                "w": 55,
+                "h": 16,
+                "sz": [
+                  "HUG",
+                  "HUG"
+                ],
+                "fill": [
+                  "$text/tertiary"
+                ],
+                "txt": "새로고침 중",
+                "ts": "Caption/Regular"
+              }
+            ]
+          },
+          {
+            "t": "FRAME",
+            "n": "frame",
+            "w": 360,
+            "h": 72,
+            "var": {
+              "itemSpacing": "space/12",
+              "paddingLeft": "space/16",
+              "paddingTop": "space/12",
+              "paddingRight": "space/16",
+              "paddingBottom": "space/12"
+            },
+            "lay": {
+              "m": "HORIZONTAL",
+              "pad": [
+                12,
+                16,
+                12,
+                16
+              ],
+              "gap": 12,
+              "main": "MIN",
+              "cross": "CENTER",
+              "sz": [
+                "FIXED",
+                "HUG"
+              ]
+            },
+            "ch": [
+              {
+                "t": "RECTANGLE",
+                "n": "Rectangle",
+                "w": 48,
+                "h": 48,
+                "var": {
+                  "topLeftRadius": "radius/8",
+                  "topRightRadius": "radius/8",
+                  "bottomLeftRadius": "radius/8",
+                  "bottomRightRadius": "radius/8"
+                },
+                "sz": [
+                  "FIXED",
+                  "FIXED"
+                ],
+                "r": 8,
+                "fill": [
+                  "$bg/placeholder"
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 200,
+                "h": 28,
+                "lay": {
+                  "m": "VERTICAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 6,
+                  "main": "MIN",
+                  "cross": "MIN",
+                  "sz": [
+                    "HUG",
+                    "HUG"
+                  ]
+                },
+                "ch": [
+                  {
+                    "t": "RECTANGLE",
+                    "n": "Rectangle",
+                    "w": 200,
+                    "h": 12,
+                    "var": {
+                      "topLeftRadius": "radius/4",
+                      "topRightRadius": "radius/4",
+                      "bottomLeftRadius": "radius/4",
+                      "bottomRightRadius": "radius/4"
+                    },
+                    "sz": [
+                      "FIXED",
+                      "FIXED"
+                    ],
+                    "r": 4,
+                    "fill": [
+                      "$bg/strong"
+                    ]
+                  },
+                  {
+                    "t": "RECTANGLE",
+                    "n": "Rectangle",
+                    "w": 120,
+                    "h": 10,
+                    "var": {
+                      "topLeftRadius": "radius/4",
+                      "topRightRadius": "radius/4",
+                      "bottomLeftRadius": "radius/4",
+                      "bottomRightRadius": "radius/4"
+                    },
+                    "sz": [
+                      "FIXED",
+                      "FIXED"
+                    ],
+                    "r": 4,
+                    "fill": [
+                      "$bg/muted"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "FRAME",
+            "n": "frame",
+            "w": 360,
+            "h": 72,
+            "var": {
+              "itemSpacing": "space/12",
+              "paddingLeft": "space/16",
+              "paddingTop": "space/12",
+              "paddingRight": "space/16",
+              "paddingBottom": "space/12"
+            },
+            "lay": {
+              "m": "HORIZONTAL",
+              "pad": [
+                12,
+                16,
+                12,
+                16
+              ],
+              "gap": 12,
+              "main": "MIN",
+              "cross": "CENTER",
+              "sz": [
+                "FIXED",
+                "HUG"
+              ]
+            },
+            "ch": [
+              {
+                "t": "RECTANGLE",
+                "n": "Rectangle",
+                "w": 48,
+                "h": 48,
+                "var": {
+                  "topLeftRadius": "radius/8",
+                  "topRightRadius": "radius/8",
+                  "bottomLeftRadius": "radius/8",
+                  "bottomRightRadius": "radius/8"
+                },
+                "sz": [
+                  "FIXED",
+                  "FIXED"
+                ],
+                "r": 8,
+                "fill": [
+                  "$bg/placeholder"
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 200,
+                "h": 28,
+                "lay": {
+                  "m": "VERTICAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 6,
+                  "main": "MIN",
+                  "cross": "MIN",
+                  "sz": [
+                    "HUG",
+                    "HUG"
+                  ]
+                },
+                "ch": [
+                  {
+                    "t": "RECTANGLE",
+                    "n": "Rectangle",
+                    "w": 200,
+                    "h": 12,
+                    "var": {
+                      "topLeftRadius": "radius/4",
+                      "topRightRadius": "radius/4",
+                      "bottomLeftRadius": "radius/4",
+                      "bottomRightRadius": "radius/4"
+                    },
+                    "sz": [
+                      "FIXED",
+                      "FIXED"
+                    ],
+                    "r": 4,
+                    "fill": [
+                      "$bg/strong"
+                    ]
+                  },
+                  {
+                    "t": "RECTANGLE",
+                    "n": "Rectangle",
+                    "w": 120,
+                    "h": 10,
+                    "var": {
+                      "topLeftRadius": "radius/4",
+                      "topRightRadius": "radius/4",
+                      "bottomLeftRadius": "radius/4",
+                      "bottomRightRadius": "radius/4"
+                    },
+                    "sz": [
+                      "FIXED",
+                      "FIXED"
+                    ],
+                    "r": 4,
+                    "fill": [
+                      "$bg/muted"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "FRAME",
+            "n": "frame",
+            "w": 360,
+            "h": 72,
+            "var": {
+              "itemSpacing": "space/12",
+              "paddingLeft": "space/16",
+              "paddingTop": "space/12",
+              "paddingRight": "space/16",
+              "paddingBottom": "space/12"
+            },
+            "lay": {
+              "m": "HORIZONTAL",
+              "pad": [
+                12,
+                16,
+                12,
+                16
+              ],
+              "gap": 12,
+              "main": "MIN",
+              "cross": "CENTER",
+              "sz": [
+                "FIXED",
+                "HUG"
+              ]
+            },
+            "ch": [
+              {
+                "t": "RECTANGLE",
+                "n": "Rectangle",
+                "w": 48,
+                "h": 48,
+                "var": {
+                  "topLeftRadius": "radius/8",
+                  "topRightRadius": "radius/8",
+                  "bottomLeftRadius": "radius/8",
+                  "bottomRightRadius": "radius/8"
+                },
+                "sz": [
+                  "FIXED",
+                  "FIXED"
+                ],
+                "r": 8,
+                "fill": [
+                  "$bg/placeholder"
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 200,
+                "h": 28,
+                "lay": {
+                  "m": "VERTICAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 6,
+                  "main": "MIN",
+                  "cross": "MIN",
+                  "sz": [
+                    "HUG",
+                    "HUG"
+                  ]
+                },
+                "ch": [
+                  {
+                    "t": "RECTANGLE",
+                    "n": "Rectangle",
+                    "w": 200,
+                    "h": 12,
+                    "var": {
+                      "topLeftRadius": "radius/4",
+                      "topRightRadius": "radius/4",
+                      "bottomLeftRadius": "radius/4",
+                      "bottomRightRadius": "radius/4"
+                    },
+                    "sz": [
+                      "FIXED",
+                      "FIXED"
+                    ],
+                    "r": 4,
+                    "fill": [
+                      "$bg/strong"
+                    ]
+                  },
+                  {
+                    "t": "RECTANGLE",
+                    "n": "Rectangle",
+                    "w": 120,
+                    "h": 10,
+                    "var": {
+                      "topLeftRadius": "radius/4",
+                      "topRightRadius": "radius/4",
+                      "bottomLeftRadius": "radius/4",
+                      "bottomRightRadius": "radius/4"
+                    },
+                    "sz": [
+                      "FIXED",
+                      "FIXED"
+                    ],
+                    "r": 4,
+                    "fill": [
+                      "$bg/muted"
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "COMPONENT_SET",
+      "name": "Skeleton",
+      "id": "11:193",
+      "desc": "스켈레톤 — 불러오는 동안 나타날 콘텐츠의 윤곽을 먼저 보인다 / 가르는 기준: Spinner는 「처리 중」만 알린다. 같이 쓰지 않는다",
+      "props": {
+        "Type": {
+          "type": "VARIANT",
+          "def": "List",
+          "opts": [
+            "List",
+            "Card"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "t": "COMPONENT",
+          "n": "Type=List",
+          "w": 360,
+          "h": 192,
+          "lay": {
+            "m": "VERTICAL",
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "gap": 0,
+            "main": "MIN",
+            "cross": "MIN",
+            "sz": [
+              "FIXED",
+              "HUG"
+            ]
+          },
+          "fill": [
+            "$bg/page"
+          ],
+          "ch": [
+            {
+              "t": "FRAME",
+              "n": "frame",
+              "w": 360,
+              "h": 64,
+              "var": {
+                "itemSpacing": "space/12",
+                "paddingLeft": "space/16",
+                "paddingTop": "space/12",
+                "paddingRight": "space/16",
+                "paddingBottom": "space/12"
+              },
+              "lay": {
+                "m": "HORIZONTAL",
+                "pad": [
+                  12,
+                  16,
+                  12,
+                  16
+                ],
+                "gap": 12,
+                "main": "MIN",
+                "cross": "CENTER",
+                "sz": [
+                  "FIXED",
+                  "HUG"
+                ]
+              },
+              "ch": [
+                {
+                  "t": "RECTANGLE",
+                  "n": "Rectangle",
+                  "w": 40,
+                  "h": 40,
+                  "var": {
+                    "topLeftRadius": "radius/full",
+                    "topRightRadius": "radius/full",
+                    "bottomLeftRadius": "radius/full",
+                    "bottomRightRadius": "radius/full"
+                  },
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ],
+                  "r": 999,
+                  "fill": [
+                    "$bg/muted"
+                  ]
+                },
+                {
+                  "t": "FRAME",
+                  "n": "frame",
+                  "w": 260,
+                  "h": 30,
+                  "var": {
+                    "itemSpacing": "space/8"
+                  },
+                  "lay": {
+                    "m": "VERTICAL",
+                    "pad": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "gap": 8,
+                    "main": "MIN",
+                    "cross": "MIN",
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ]
+                  },
+                  "ch": [
+                    {
+                      "t": "RECTANGLE",
+                      "n": "Rectangle",
+                      "w": 180,
+                      "h": 12,
+                      "var": {
+                        "topLeftRadius": "radius/4",
+                        "topRightRadius": "radius/4",
+                        "bottomLeftRadius": "radius/4",
+                        "bottomRightRadius": "radius/4"
+                      },
+                      "sz": [
+                        "FIXED",
+                        "FIXED"
+                      ],
+                      "r": 4,
+                      "fill": [
+                        "$bg/muted"
+                      ]
+                    },
+                    {
+                      "t": "RECTANGLE",
+                      "n": "Rectangle",
+                      "w": 260,
+                      "h": 10,
+                      "var": {
+                        "topLeftRadius": "radius/4",
+                        "topRightRadius": "radius/4",
+                        "bottomLeftRadius": "radius/4",
+                        "bottomRightRadius": "radius/4"
+                      },
+                      "sz": [
+                        "FIXED",
+                        "FIXED"
+                      ],
+                      "r": 4,
+                      "fill": [
+                        "$bg/muted"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "FRAME",
+              "n": "frame",
+              "w": 360,
+              "h": 64,
+              "var": {
+                "itemSpacing": "space/12",
+                "paddingLeft": "space/16",
+                "paddingTop": "space/12",
+                "paddingRight": "space/16",
+                "paddingBottom": "space/12"
+              },
+              "lay": {
+                "m": "HORIZONTAL",
+                "pad": [
+                  12,
+                  16,
+                  12,
+                  16
+                ],
+                "gap": 12,
+                "main": "MIN",
+                "cross": "CENTER",
+                "sz": [
+                  "FIXED",
+                  "HUG"
+                ]
+              },
+              "ch": [
+                {
+                  "t": "RECTANGLE",
+                  "n": "Rectangle",
+                  "w": 40,
+                  "h": 40,
+                  "var": {
+                    "topLeftRadius": "radius/full",
+                    "topRightRadius": "radius/full",
+                    "bottomLeftRadius": "radius/full",
+                    "bottomRightRadius": "radius/full"
+                  },
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ],
+                  "r": 999,
+                  "fill": [
+                    "$bg/muted"
+                  ]
+                },
+                {
+                  "t": "FRAME",
+                  "n": "frame",
+                  "w": 260,
+                  "h": 30,
+                  "var": {
+                    "itemSpacing": "space/8"
+                  },
+                  "lay": {
+                    "m": "VERTICAL",
+                    "pad": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "gap": 8,
+                    "main": "MIN",
+                    "cross": "MIN",
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ]
+                  },
+                  "ch": [
+                    {
+                      "t": "RECTANGLE",
+                      "n": "Rectangle",
+                      "w": 180,
+                      "h": 12,
+                      "var": {
+                        "topLeftRadius": "radius/4",
+                        "topRightRadius": "radius/4",
+                        "bottomLeftRadius": "radius/4",
+                        "bottomRightRadius": "radius/4"
+                      },
+                      "sz": [
+                        "FIXED",
+                        "FIXED"
+                      ],
+                      "r": 4,
+                      "fill": [
+                        "$bg/muted"
+                      ]
+                    },
+                    {
+                      "t": "RECTANGLE",
+                      "n": "Rectangle",
+                      "w": 260,
+                      "h": 10,
+                      "var": {
+                        "topLeftRadius": "radius/4",
+                        "topRightRadius": "radius/4",
+                        "bottomLeftRadius": "radius/4",
+                        "bottomRightRadius": "radius/4"
+                      },
+                      "sz": [
+                        "FIXED",
+                        "FIXED"
+                      ],
+                      "r": 4,
+                      "fill": [
+                        "$bg/muted"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "FRAME",
+              "n": "frame",
+              "w": 360,
+              "h": 64,
+              "var": {
+                "itemSpacing": "space/12",
+                "paddingLeft": "space/16",
+                "paddingTop": "space/12",
+                "paddingRight": "space/16",
+                "paddingBottom": "space/12"
+              },
+              "lay": {
+                "m": "HORIZONTAL",
+                "pad": [
+                  12,
+                  16,
+                  12,
+                  16
+                ],
+                "gap": 12,
+                "main": "MIN",
+                "cross": "CENTER",
+                "sz": [
+                  "FIXED",
+                  "HUG"
+                ]
+              },
+              "ch": [
+                {
+                  "t": "RECTANGLE",
+                  "n": "Rectangle",
+                  "w": 40,
+                  "h": 40,
+                  "var": {
+                    "topLeftRadius": "radius/full",
+                    "topRightRadius": "radius/full",
+                    "bottomLeftRadius": "radius/full",
+                    "bottomRightRadius": "radius/full"
+                  },
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ],
+                  "r": 999,
+                  "fill": [
+                    "$bg/muted"
+                  ]
+                },
+                {
+                  "t": "FRAME",
+                  "n": "frame",
+                  "w": 260,
+                  "h": 30,
+                  "var": {
+                    "itemSpacing": "space/8"
+                  },
+                  "lay": {
+                    "m": "VERTICAL",
+                    "pad": [
+                      0,
+                      0,
+                      0,
+                      0
+                    ],
+                    "gap": 8,
+                    "main": "MIN",
+                    "cross": "MIN",
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ]
+                  },
+                  "ch": [
+                    {
+                      "t": "RECTANGLE",
+                      "n": "Rectangle",
+                      "w": 180,
+                      "h": 12,
+                      "var": {
+                        "topLeftRadius": "radius/4",
+                        "topRightRadius": "radius/4",
+                        "bottomLeftRadius": "radius/4",
+                        "bottomRightRadius": "radius/4"
+                      },
+                      "sz": [
+                        "FIXED",
+                        "FIXED"
+                      ],
+                      "r": 4,
+                      "fill": [
+                        "$bg/muted"
+                      ]
+                    },
+                    {
+                      "t": "RECTANGLE",
+                      "n": "Rectangle",
+                      "w": 260,
+                      "h": 10,
+                      "var": {
+                        "topLeftRadius": "radius/4",
+                        "topRightRadius": "radius/4",
+                        "bottomLeftRadius": "radius/4",
+                        "bottomRightRadius": "radius/4"
+                      },
+                      "sz": [
+                        "FIXED",
+                        "FIXED"
+                      ],
+                      "r": 4,
+                      "fill": [
+                        "$bg/muted"
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "COMPONENT",
+          "n": "Type=Card",
+          "w": 360,
+          "h": 218,
+          "lay": {
+            "m": "VERTICAL",
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "gap": 0,
+            "main": "MIN",
+            "cross": "MIN",
+            "sz": [
+              "FIXED",
+              "HUG"
+            ]
+          },
+          "fill": [
+            "$bg/page"
+          ],
+          "ch": [
+            {
+              "t": "FRAME",
+              "n": "frame",
+              "w": 360,
+              "h": 218,
+              "var": {
+                "paddingLeft": "space/16",
+                "paddingTop": "space/16",
+                "paddingRight": "space/16",
+                "paddingBottom": "space/16"
+              },
+              "lay": {
+                "m": "VERTICAL",
+                "pad": [
+                  16,
+                  16,
+                  16,
+                  16
+                ],
+                "gap": 10,
+                "main": "MIN",
+                "cross": "MIN",
+                "sz": [
+                  "FIXED",
+                  "HUG"
+                ]
+              },
+              "ch": [
+                {
+                  "t": "RECTANGLE",
+                  "n": "Rectangle",
+                  "w": 328,
+                  "h": 140,
+                  "var": {
+                    "topLeftRadius": "radius/8",
+                    "topRightRadius": "radius/8",
+                    "bottomLeftRadius": "radius/8",
+                    "bottomRightRadius": "radius/8"
+                  },
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ],
+                  "r": 8,
+                  "fill": [
+                    "$bg/muted"
+                  ]
+                },
+                {
+                  "t": "RECTANGLE",
+                  "n": "Rectangle",
+                  "w": 220,
+                  "h": 14,
+                  "var": {
+                    "topLeftRadius": "radius/4",
+                    "topRightRadius": "radius/4",
+                    "bottomLeftRadius": "radius/4",
+                    "bottomRightRadius": "radius/4"
+                  },
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ],
+                  "r": 4,
+                  "fill": [
+                    "$bg/muted"
+                  ]
+                },
+                {
+                  "t": "RECTANGLE",
+                  "n": "Rectangle",
+                  "w": 120,
+                  "h": 12,
+                  "var": {
+                    "topLeftRadius": "radius/4",
+                    "topRightRadius": "radius/4",
+                    "bottomLeftRadius": "radius/4",
+                    "bottomRightRadius": "radius/4"
+                  },
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ],
+                  "r": 4,
+                  "fill": [
+                    "$bg/muted"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "COMPONENT",
+      "name": "Snackbar",
+      "id": "11:197",
+      "desc": "스낵바 — 아래에 잠깐 떠서 결과를 알리고 「되돌리기」·「다시 시도」 같은 행동 하나를 준다. 행동은 밑줄 없는 굵은 글자 버튼으로 둔다 / 가르는 기준: Toast는 행동 없이 한 줄만 보인다",
+      "tree": {
+        "t": "COMPONENT",
+        "n": "Snackbar",
+        "w": 328,
+        "h": 48,
+        "var": {
+          "itemSpacing": "space/12",
+          "paddingLeft": "space/16",
+          "paddingRight": "space/16",
+          "topLeftRadius": "radius/8",
+          "topRightRadius": "radius/8",
+          "bottomLeftRadius": "radius/8",
+          "bottomRightRadius": "radius/8"
+        },
+        "lay": {
+          "m": "HORIZONTAL",
+          "pad": [
+            14,
+            16,
+            14,
+            16
+          ],
+          "gap": 12,
+          "main": "MIN",
+          "cross": "CENTER",
+          "sz": [
+            "FIXED",
+            "HUG"
+          ]
+        },
+        "r": 8,
+        "fill": [
+          "$bg/inverse"
+        ],
+        "ch": [
+          {
+            "t": "TEXT",
+            "n": "장바구니에서 1개를 뺐습니다.",
+            "w": 235,
+            "h": 20,
+            "sz": [
+              "FILL",
+              "HUG"
+            ],
+            "fill": [
+              "$text/inverse"
+            ],
+            "txt": "장바구니에서 1개를 뺐습니다.",
+            "ts": "Body 2/Regular"
+          },
+          {
+            "t": "TEXT",
+            "n": "Action · 되돌리기",
+            "w": 49,
+            "h": 20,
+            "sz": [
+              "HUG",
+              "HUG"
+            ],
+            "fill": [
+              "$text/inverse"
+            ],
+            "txt": "되돌리기",
+            "ts": "Body 2/SemiBold"
+          }
+        ]
+      }
+    },
+    {
+      "type": "COMPONENT_SET",
+      "name": "Spinner",
+      "id": "11:213",
+      "desc": "스피너 — 처리 중임을 도는 원으로 알린다. 끝을 아는 변형은 원이 채워진다 / 가르는 기준: —",
+      "props": {
+        "Type": {
+          "type": "VARIANT",
+          "def": "Indeterminate",
+          "opts": [
+            "Indeterminate",
+            "Determinate"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "t": "COMPONENT",
+          "n": "Type=Indeterminate",
+          "w": 32,
+          "h": 32,
+          "lay": {
+            "m": "HORIZONTAL",
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "gap": 0,
+            "main": "MIN",
+            "cross": "MIN",
+            "sz": [
+              "HUG",
+              "HUG"
+            ]
+          },
+          "ch": [
+            {
+              "t": "FRAME",
+              "n": "Spinner",
+              "w": 32,
+              "h": 32,
+              "sz": [
+                "FIXED",
+                "FIXED"
+              ],
+              "ch": [
+                {
+                  "t": "ELLIPSE",
+                  "n": "Ellipse",
+                  "w": 32,
+                  "h": 32,
+                  "x": 0,
+                  "y": 0,
+                  "fill": [
+                    "$bg/strong"
+                  ]
+                },
+                {
+                  "t": "ELLIPSE",
+                  "n": "Ellipse",
+                  "w": 32,
+                  "h": 32,
+                  "x": 0,
+                  "y": 0,
+                  "fill": [
+                    "$icon/default"
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "COMPONENT",
+          "n": "Type=Determinate",
+          "w": 48,
+          "h": 70,
+          "lay": {
+            "m": "VERTICAL",
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "gap": 6,
+            "main": "MIN",
+            "cross": "CENTER",
+            "sz": [
+              "HUG",
+              "HUG"
+            ]
+          },
+          "ch": [
+            {
+              "t": "FRAME",
+              "n": "Spinner",
+              "w": 48,
+              "h": 48,
+              "sz": [
+                "FIXED",
+                "FIXED"
+              ],
+              "ch": [
+                {
+                  "t": "ELLIPSE",
+                  "n": "Ellipse",
+                  "w": 48,
+                  "h": 48,
+                  "x": 0,
+                  "y": 0,
+                  "fill": [
+                    "$bg/strong"
+                  ]
+                },
+                {
+                  "t": "ELLIPSE",
+                  "n": "Ellipse",
+                  "w": 48,
+                  "h": 48,
+                  "x": 0,
+                  "y": 0,
+                  "fill": [
+                    "$icon/point"
+                  ]
+                }
+              ]
+            },
+            {
+              "t": "TEXT",
+              "n": "62%",
+              "w": 26,
+              "h": 16,
+              "sz": [
+                "HUG",
+                "HUG"
+              ],
+              "fill": [
+                "$text/primary"
+              ],
+              "txt": "62%",
+              "ts": "Caption/Medium"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "COMPONENT",
+      "name": "Toast",
+      "id": "11:218",
+      "desc": "토스트 — 행동 결과를 한 줄로 잠깐 보이고 사라진다. 누를 것이 없다 / 가르는 기준: 행동이 필요하면 Snackbar",
+      "tree": {
+        "t": "COMPONENT",
+        "n": "Toast",
+        "w": 171,
+        "h": 40,
+        "var": {
+          "paddingLeft": "space/16",
+          "paddingRight": "space/16",
+          "topLeftRadius": "radius/full",
+          "topRightRadius": "radius/full",
+          "bottomLeftRadius": "radius/full",
+          "bottomRightRadius": "radius/full"
+        },
+        "lay": {
+          "m": "HORIZONTAL",
+          "pad": [
+            10,
+            16,
+            10,
+            16
+          ],
+          "gap": 6,
+          "main": "MIN",
+          "cross": "CENTER",
+          "sz": [
+            "HUG",
+            "HUG"
+          ]
+        },
+        "r": 999,
+        "fill": [
+          "$bg/inverse"
+        ],
+        "ch": [
+          {
+            "t": "INSTANCE",
+            "n": "Icon/Line/Check",
+            "w": 20,
+            "h": 20,
+            "var": {
+              "width": "icon-size/md",
+              "height": "icon-size/md"
+            },
+            "sz": [
+              "FIXED",
+              "FIXED"
+            ],
+            "of": "Icon/Line/Check"
+          },
+          {
+            "t": "TEXT",
+            "n": "주소를 복사했습니다",
+            "w": 113,
+            "h": 20,
+            "sz": [
+              "HUG",
+              "HUG"
+            ],
+            "fill": [
+              "$text/inverse"
+            ],
+            "txt": "주소를 복사했습니다",
+            "ts": "Body 2/Regular"
+          }
+        ]
+      }
+    },
+    {
+      "type": "COMPONENT",
+      "name": "Coach mark",
+      "id": "11:233",
+      "desc": "코치마크 — 화면 요소를 밝혀 새 기능·사용 순서를 단계별로 안내한다(이전 · 다음 · 그만 보기) / 가르는 기준: Tooltip은 요소 하나를 짧게 설명한다",
+      "tree": {
+        "t": "COMPONENT",
+        "n": "Coach mark",
+        "w": 360,
+        "h": 300,
+        "fill": [
+          "$bg/dim"
+        ],
+        "ch": [
+          {
+            "t": "FRAME",
+            "n": "frame",
+            "w": 48,
+            "h": 48,
+            "x": 296,
+            "y": 16,
+            "var": {
+              "topLeftRadius": "radius/full",
+              "topRightRadius": "radius/full",
+              "bottomLeftRadius": "radius/full",
+              "bottomRightRadius": "radius/full"
+            },
+            "lay": {
+              "m": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 0,
+              "main": "CENTER",
+              "cross": "CENTER",
+              "sz": [
+                "FIXED",
+                "FIXED"
+              ]
+            },
+            "r": 999,
+            "fill": [
+              "$bg/page"
+            ],
+            "ch": [
+              {
+                "t": "INSTANCE",
+                "n": "Icon/Line/Share",
+                "w": 24,
+                "h": 24,
+                "var": {
+                  "width": "icon-size/lg",
+                  "height": "icon-size/lg"
+                },
+                "sz": [
+                  "FIXED",
+                  "FIXED"
+                ],
+                "of": "Icon/Line/Share"
+              }
+            ]
+          },
+          {
+            "t": "FRAME",
+            "n": "frame",
+            "w": 296,
+            "h": 144,
+            "x": 48,
+            "y": 80,
+            "var": {
+              "itemSpacing": "space/12",
+              "paddingLeft": "space/16",
+              "paddingTop": "space/16",
+              "paddingRight": "space/16",
+              "paddingBottom": "space/16",
+              "topLeftRadius": "radius/12",
+              "topRightRadius": "radius/12",
+              "bottomLeftRadius": "radius/12",
+              "bottomRightRadius": "radius/12"
+            },
+            "lay": {
+              "m": "VERTICAL",
+              "pad": [
+                16,
+                16,
+                16,
+                16
+              ],
+              "gap": 12,
+              "main": "MIN",
+              "cross": "MIN",
+              "sz": [
+                "FIXED",
+                "HUG"
+              ]
+            },
+            "r": 12,
+            "fill": [
+              "$bg/page"
+            ],
+            "ch": [
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 264,
+                "h": 68,
+                "var": {
+                  "itemSpacing": "space/4"
+                },
+                "lay": {
+                  "m": "VERTICAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "MIN",
+                  "cross": "MIN",
+                  "sz": [
+                    "FIXED",
+                    "HUG"
+                  ]
+                },
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "일정을 가족과 함께 보세요",
+                    "w": 164,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "일정을 가족과 함께 보세요",
+                    "ts": "Body 1/SemiBold"
+                  },
+                  {
+                    "t": "TEXT",
+                    "n": "공유 버튼을 눌러 가족을 초대하면 같은 일정",
+                    "w": 264,
+                    "h": 40,
+                    "sz": [
+                      "FIXED",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/secondary"
+                    ],
+                    "txt": "공유 버튼을 눌러 가족을 초대하면 같은 일정을 볼 수 있습니다.",
+                    "ts": "Body 2/Regular"
+                  }
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 264,
+                "h": 32,
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "SPACE_BETWEEN",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "HUG"
+                  ]
+                },
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "1/3 · 그만 보기",
+                    "w": 71,
+                    "h": 16,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/tertiary"
+                    ],
+                    "txt": "1/3 · 그만 보기",
+                    "ts": "Caption/Regular"
+                  },
+                  {
+                    "t": "FRAME",
+                    "n": "frame",
+                    "w": 53,
+                    "h": 32,
+                    "var": {
+                      "topLeftRadius": "radius/8",
+                      "topRightRadius": "radius/8",
+                      "bottomLeftRadius": "radius/8",
+                      "bottomRightRadius": "radius/8"
+                    },
+                    "lay": {
+                      "m": "HORIZONTAL",
+                      "pad": [
+                        6,
+                        14,
+                        6,
+                        14
+                      ],
+                      "gap": 0,
+                      "main": "MIN",
+                      "cross": "MIN",
+                      "sz": [
+                        "HUG",
+                        "HUG"
+                      ]
+                    },
+                    "r": 8,
+                    "fill": [
+                      "$bg/point"
+                    ],
+                    "ch": [
+                      {
+                        "t": "TEXT",
+                        "n": "다음",
+                        "w": 25,
+                        "h": 20,
+                        "sz": [
+                          "HUG",
+                          "HUG"
+                        ],
+                        "fill": [
+                          "$text/inverse"
+                        ],
+                        "txt": "다음",
+                        "ts": "Body 2/SemiBold"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "COMPONENT",
+      "name": "Contextual help (Toggletip)",
+      "id": "11:250",
+      "desc": "도움말 말풍선 — ⓘ·?를 눌러야 열리는 설명. 링크·닫기 등 누를 것을 담을 수 있다 / 가르는 기준: Tooltip은 짧고 누를 것이 없다",
+      "tree": {
+        "t": "COMPONENT",
+        "n": "Contextual help (Toggletip)",
+        "w": 260,
+        "h": 136,
+        "lay": {
+          "m": "VERTICAL",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gap": 6,
+          "main": "MIN",
+          "cross": "MIN",
+          "sz": [
+            "HUG",
+            "HUG"
+          ]
+        },
+        "ch": [
+          {
+            "t": "FRAME",
+            "n": "frame",
+            "w": 57,
+            "h": 20,
+            "var": {
+              "itemSpacing": "space/4"
+            },
+            "lay": {
+              "m": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "MIN",
+              "cross": "CENTER",
+              "sz": [
+                "HUG",
+                "HUG"
+              ]
+            },
+            "ch": [
+              {
+                "t": "TEXT",
+                "n": "관리비",
+                "w": 37,
+                "h": 20,
+                "sz": [
+                  "HUG",
+                  "HUG"
+                ],
+                "fill": [
+                  "$text/primary"
+                ],
+                "txt": "관리비",
+                "ts": "Body 2/SemiBold"
+              },
+              {
+                "t": "INSTANCE",
+                "n": "Icon/Line/Help",
+                "w": 16,
+                "h": 16,
+                "var": {
+                  "width": "icon-size/sm",
+                  "height": "icon-size/sm"
+                },
+                "sz": [
+                  "FIXED",
+                  "FIXED"
+                ],
+                "of": "Icon/Line/Help"
+              }
+            ]
+          },
+          {
+            "t": "FRAME",
+            "n": "frame",
+            "w": 260,
+            "h": 110,
+            "var": {
+              "itemSpacing": "space/8",
+              "paddingTop": "space/12",
+              "paddingRight": "space/12",
+              "paddingBottom": "space/12",
+              "topLeftRadius": "radius/8",
+              "topRightRadius": "radius/8",
+              "bottomLeftRadius": "radius/8",
+              "bottomRightRadius": "radius/8"
+            },
+            "lay": {
+              "m": "VERTICAL",
+              "pad": [
+                12,
+                12,
+                12,
+                14
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "MIN",
+              "sz": [
+                "FIXED",
+                "HUG"
+              ]
+            },
+            "r": 8,
+            "fill": [
+              "$bg/page"
+            ],
+            "stroke": [
+              "$border/strong"
+            ],
+            "sw": 1,
+            "ch": [
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 234,
+                "h": 20,
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "SPACE_BETWEEN",
+                  "cross": "MIN",
+                  "sz": [
+                    "FIXED",
+                    "HUG"
+                  ]
+                },
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "관리비란?",
+                    "w": 56,
+                    "h": 20,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "관리비란?",
+                    "ts": "Body 2/SemiBold"
+                  },
+                  {
+                    "t": "INSTANCE",
+                    "n": "Icon/Line/Close",
+                    "w": 16,
+                    "h": 16,
+                    "var": {
+                      "width": "icon-size/sm",
+                      "height": "icon-size/sm"
+                    },
+                    "sz": [
+                      "FIXED",
+                      "FIXED"
+                    ],
+                    "of": "Icon/Line/Close"
+                  }
+                ]
+              },
+              {
+                "t": "TEXT",
+                "n": "공용 시설 유지·청소·경비에 드는 비용을 세",
+                "w": 234,
+                "h": 32,
+                "sz": [
+                  "FIXED",
+                  "HUG"
+                ],
+                "fill": [
+                  "$text/secondary"
+                ],
+                "txt": "공용 시설 유지·청소·경비에 드는 비용을 세대별로 나눈 금액입니다.",
+                "ts": "Caption/Regular"
+              },
+              {
+                "t": "TEXT",
+                "n": "자세히 보기",
+                "w": 55,
+                "h": 16,
+                "sz": [
+                  "HUG",
+                  "HUG"
+                ],
+                "fill": [
+                  "$text/point"
+                ],
+                "txt": "자세히 보기",
+                "ts": "Caption/Medium"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "COMPONENT",
+      "name": "Help panel",
+      "id": "11:268",
+      "desc": "도움 패널 — 화면 옆에 붙어 개념·옵션 설명을 모아 보인다 / 가르는 기준: Contextual help는 요소 하나에 붙는다",
+      "tree": {
+        "t": "COMPONENT",
+        "n": "Help panel",
+        "w": 320,
+        "h": 480,
+        "var": {
+          "itemSpacing": "space/20",
+          "paddingLeft": "space/24",
+          "paddingTop": "space/20",
+          "paddingRight": "space/24",
+          "paddingBottom": "space/20"
+        },
+        "lay": {
+          "m": "VERTICAL",
+          "pad": [
+            20,
+            24,
+            20,
+            24
+          ],
+          "gap": 20,
+          "main": "MIN",
+          "cross": "MIN",
+          "sz": [
+            "FIXED",
+            "FIXED"
+          ]
+        },
+        "fill": [
+          "$bg/page"
+        ],
+        "stroke": [
+          "$border/default"
+        ],
+        "sw": "mixed",
+        "ch": [
+          {
+            "t": "FRAME",
+            "n": "frame",
+            "w": 272,
+            "h": 30,
+            "lay": {
+              "m": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 0,
+              "main": "SPACE_BETWEEN",
+              "cross": "CENTER",
+              "sz": [
+                "FIXED",
+                "HUG"
+              ]
+            },
+            "ch": [
+              {
+                "t": "TEXT",
+                "n": "도움말",
+                "w": 52,
+                "h": 30,
+                "sz": [
+                  "HUG",
+                  "HUG"
+                ],
+                "fill": [
+                  "$text/primary"
+                ],
+                "txt": "도움말",
+                "ts": "Title 3/SemiBold"
+              },
+              {
+                "t": "INSTANCE",
+                "n": "Icon/Line/Close",
+                "w": 24,
+                "h": 24,
+                "var": {
+                  "width": "icon-size/lg",
+                  "height": "icon-size/lg"
+                },
+                "sz": [
+                  "FIXED",
+                  "FIXED"
+                ],
+                "of": "Icon/Line/Close"
+              }
+            ]
+          },
+          {
+            "t": "FRAME",
+            "n": "frame",
+            "w": 272,
+            "h": 70,
+            "var": {
+              "itemSpacing": "space/4"
+            },
+            "lay": {
+              "m": "VERTICAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "MIN",
+              "cross": "MIN",
+              "sz": [
+                "FIXED",
+                "HUG"
+              ]
+            },
+            "ch": [
+              {
+                "t": "TEXT",
+                "n": "의결권이란?",
+                "w": 68,
+                "h": 22,
+                "sz": [
+                  "HUG",
+                  "HUG"
+                ],
+                "fill": [
+                  "$text/primary"
+                ],
+                "txt": "의결권이란?",
+                "ts": "Body 2/SemiBold"
+              },
+              {
+                "t": "TEXT",
+                "n": "총회 안건에 찬성·반대할 수 있는 권리로, ",
+                "w": 272,
+                "h": 44,
+                "sz": [
+                  "FIXED",
+                  "HUG"
+                ],
+                "fill": [
+                  "$text/secondary"
+                ],
+                "txt": "총회 안건에 찬성·반대할 수 있는 권리로, 조합원 1인당 1개입니다.",
+                "ts": "Body 2/Regular"
+              }
+            ]
+          },
+          {
+            "t": "FRAME",
+            "n": "frame",
+            "w": 272,
+            "h": 70,
+            "var": {
+              "itemSpacing": "space/4"
+            },
+            "lay": {
+              "m": "VERTICAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "MIN",
+              "cross": "MIN",
+              "sz": [
+                "FIXED",
+                "HUG"
+              ]
+            },
+            "ch": [
+              {
+                "t": "TEXT",
+                "n": "서면 결의",
+                "w": 52,
+                "h": 22,
+                "sz": [
+                  "HUG",
+                  "HUG"
+                ],
+                "fill": [
+                  "$text/primary"
+                ],
+                "txt": "서면 결의",
+                "ts": "Body 2/SemiBold"
+              },
+              {
+                "t": "TEXT",
+                "n": "총회에 나오지 못하는 조합원이 서면으로 미리",
+                "w": 272,
+                "h": 44,
+                "sz": [
+                  "FIXED",
+                  "HUG"
+                ],
+                "fill": [
+                  "$text/secondary"
+                ],
+                "txt": "총회에 나오지 못하는 조합원이 서면으로 미리 의사를 표시하는 방법입니다.",
+                "ts": "Body 2/Regular"
+              }
+            ]
+          },
+          {
+            "t": "FRAME",
+            "n": "frame",
+            "w": 149,
+            "h": 22,
+            "var": {
+              "itemSpacing": "space/2"
+            },
+            "lay": {
+              "m": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 2,
+              "main": "MIN",
+              "cross": "CENTER",
+              "sz": [
+                "HUG",
+                "HUG"
+              ]
+            },
+            "ch": [
+              {
+                "t": "TEXT",
+                "n": "도움말 센터에서 더 보기",
+                "w": 131,
+                "h": 22,
+                "sz": [
+                  "HUG",
+                  "HUG"
+                ],
+                "fill": [
+                  "$text/point"
+                ],
+                "txt": "도움말 센터에서 더 보기",
+                "ts": "Body 2/SemiBold"
+              },
+              {
+                "t": "INSTANCE",
+                "n": "Icon/Line/External",
+                "w": 16,
+                "h": 16,
+                "var": {
+                  "width": "icon-size/sm",
+                  "height": "icon-size/sm"
+                },
+                "sz": [
+                  "FIXED",
+                  "FIXED"
+                ],
+                "of": "Icon/Line/External"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "COMPONENT_SET",
+      "name": "Tooltip",
+      "id": "20:183",
+      "desc": "툴팁 — 길게 누르거나(앱) 마우스를 올리면(웹) 짧은 설명을 보인다. 누를 것이 없다 / 가르는 기준: 누를 것이 있으면 Contextual help. 꼬리 위치는 Popover와 같다: 가운데가 기본, 가장자리에 걸리면 왼쪽 · 오른쪽",
+      "props": {
+        "Placement": {
+          "type": "VARIANT",
+          "def": "Center",
+          "opts": [
+            "Center",
+            "Left",
+            "Right"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "t": "COMPONENT",
+          "n": "Placement=Center",
+          "w": 124,
+          "h": 33,
+          "lay": {
+            "m": "VERTICAL",
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "gap": -1,
+            "main": "MIN",
+            "cross": "MIN",
+            "sz": [
+              "HUG",
+              "HUG"
+            ]
+          },
+          "ch": [
+            {
+              "t": "FRAME",
+              "n": "frame",
+              "w": 124,
+              "h": 28,
+              "lay": {
+                "m": "HORIZONTAL",
+                "pad": [
+                  6,
+                  10,
+                  6,
+                  10
+                ],
+                "gap": 0,
+                "main": "MIN",
+                "cross": "MIN",
+                "sz": [
+                  "HUG",
+                  "HUG"
+                ]
+              },
+              "r": 6,
+              "fill": [
+                "$bg/inverse"
+              ],
+              "ch": [
+                {
+                  "t": "TEXT",
+                  "n": "최근 30일 기준입니다",
+                  "w": 104,
+                  "h": 16,
+                  "sz": [
+                    "HUG",
+                    "HUG"
+                  ],
+                  "fill": [
+                    "$text/inverse"
+                  ],
+                  "txt": "최근 30일 기준입니다",
+                  "ts": "Caption/Regular"
+                }
+              ]
+            },
+            {
+              "t": "FRAME",
+              "n": "tail-row",
+              "w": 124,
+              "h": 6,
+              "lay": {
+                "m": "HORIZONTAL",
+                "pad": [
+                  0,
+                  12,
+                  0,
+                  12
+                ],
+                "gap": 0,
+                "main": "CENTER",
+                "cross": "MIN",
+                "sz": [
+                  "FILL",
+                  "HUG"
+                ]
+              },
+              "ch": [
+                {
+                  "t": "VECTOR",
+                  "n": "tail",
+                  "w": 12,
+                  "h": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "COMPONENT",
+          "n": "Placement=Left",
+          "w": 124,
+          "h": 33,
+          "lay": {
+            "m": "VERTICAL",
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "gap": -1,
+            "main": "MIN",
+            "cross": "MIN",
+            "sz": [
+              "HUG",
+              "HUG"
+            ]
+          },
+          "ch": [
+            {
+              "t": "FRAME",
+              "n": "frame",
+              "w": 124,
+              "h": 28,
+              "lay": {
+                "m": "HORIZONTAL",
+                "pad": [
+                  6,
+                  10,
+                  6,
+                  10
+                ],
+                "gap": 0,
+                "main": "MIN",
+                "cross": "MIN",
+                "sz": [
+                  "HUG",
+                  "HUG"
+                ]
+              },
+              "r": 6,
+              "fill": [
+                "$bg/inverse"
+              ],
+              "ch": [
+                {
+                  "t": "TEXT",
+                  "n": "최근 30일 기준입니다",
+                  "w": 104,
+                  "h": 16,
+                  "sz": [
+                    "HUG",
+                    "HUG"
+                  ],
+                  "fill": [
+                    "$text/inverse"
+                  ],
+                  "txt": "최근 30일 기준입니다",
+                  "ts": "Caption/Regular"
+                }
+              ]
+            },
+            {
+              "t": "FRAME",
+              "n": "tail-row",
+              "w": 124,
+              "h": 6,
+              "lay": {
+                "m": "HORIZONTAL",
+                "pad": [
+                  0,
+                  12,
+                  0,
+                  12
+                ],
+                "gap": 0,
+                "main": "MIN",
+                "cross": "MIN",
+                "sz": [
+                  "FILL",
+                  "HUG"
+                ]
+              },
+              "ch": [
+                {
+                  "t": "VECTOR",
+                  "n": "tail",
+                  "w": 12,
+                  "h": 6
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "t": "COMPONENT",
+          "n": "Placement=Right",
+          "w": 124,
+          "h": 33,
+          "lay": {
+            "m": "VERTICAL",
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "gap": -1,
+            "main": "MIN",
+            "cross": "MIN",
+            "sz": [
+              "HUG",
+              "HUG"
+            ]
+          },
+          "ch": [
+            {
+              "t": "FRAME",
+              "n": "frame",
+              "w": 124,
+              "h": 28,
+              "lay": {
+                "m": "HORIZONTAL",
+                "pad": [
+                  6,
+                  10,
+                  6,
+                  10
+                ],
+                "gap": 0,
+                "main": "MIN",
+                "cross": "MIN",
+                "sz": [
+                  "HUG",
+                  "HUG"
+                ]
+              },
+              "r": 6,
+              "fill": [
+                "$bg/inverse"
+              ],
+              "ch": [
+                {
+                  "t": "TEXT",
+                  "n": "최근 30일 기준입니다",
+                  "w": 104,
+                  "h": 16,
+                  "sz": [
+                    "HUG",
+                    "HUG"
+                  ],
+                  "fill": [
+                    "$text/inverse"
+                  ],
+                  "txt": "최근 30일 기준입니다",
+                  "ts": "Caption/Regular"
+                }
+              ]
+            },
+            {
+              "t": "FRAME",
+              "n": "tail-row",
+              "w": 124,
+              "h": 6,
+              "lay": {
+                "m": "HORIZONTAL",
+                "pad": [
+                  0,
+                  12,
+                  0,
+                  12
+                ],
+                "gap": 0,
+                "main": "MAX",
+                "cross": "MIN",
+                "sz": [
+                  "FILL",
+                  "HUG"
+                ]
+              },
+              "ch": [
+                {
+                  "t": "VECTOR",
+                  "n": "tail",
+                  "w": 12,
+                  "h": 6
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

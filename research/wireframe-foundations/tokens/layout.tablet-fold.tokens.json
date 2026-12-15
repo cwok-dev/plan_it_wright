@@ -1,0 +1,128 @@
+{
+  "layout": {
+    "columns": {
+      "$type": "number",
+      "$value": 8,
+      "$description": "단 수. 모바일 4단 · 패드와 폴드 8단 · 웹 12단",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ]
+        }
+      }
+    },
+    "margin": {
+      "$type": "dimension",
+      "$value": "{space.24}",
+      "$description": "화면 양옆 여백. 목록 줄 · 머리줄의 좌우 안쪽 여백도 이 값을 쓴다. 웹은 1280 틀 기준이고, 더 넓은 화면에서는 콘텐츠를 1200 폭으로 가운데 둔다",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "gutter": {
+      "$type": "dimension",
+      "$value": "{space.16}",
+      "$description": "단과 단 사이 홈. 나란한 카드 · 열 사이 간격",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "GAP"
+          ]
+        }
+      }
+    }
+  },
+  "padding": {
+    "container": {
+      "$type": "dimension",
+      "$value": "{space.16}",
+      "$description": "카드 · 목록 줄 · 칸 묶음처럼 화면 안에 놓이는 상자의 안쪽 여백",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "overlay": {
+      "$type": "dimension",
+      "$value": "{space.24}",
+      "$description": "팝업 · 시트 · 패널처럼 화면 위에 뜨는 층의 안쪽 여백",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "GAP"
+          ]
+        }
+      }
+    }
+  },
+  "gap": {
+    "inline": {
+      "$type": "dimension",
+      "$value": "{space.4}",
+      "$description": "한 덩어리 안: 아이콘–글자, 글자–배지",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "related": {
+      "$type": "dimension",
+      "$value": "{space.8}",
+      "$description": "바로 이어 읽는 것: 제목–설명, 라벨–입력 칸, 칩끼리, 나란한 버튼끼리",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "item": {
+      "$type": "dimension",
+      "$value": "{space.16}",
+      "$description": "같은 묶음 안 항목끼리: 입력 칸–입력 칸, 카드–카드",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "group": {
+      "$type": "dimension",
+      "$value": "{space.24}",
+      "$description": "묶음과 묶음 사이: 소제목이 바뀌는 곳",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "GAP"
+          ]
+        }
+      }
+    },
+    "section": {
+      "$type": "dimension",
+      "$value": "{space.40}",
+      "$description": "구역과 구역 사이: 화면을 크게 나누는 곳",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "GAP"
+          ]
+        }
+      }
+    }
+  }
+}

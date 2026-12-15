@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Layout/Mobile · 4 col",
+    "description": "Mobile: 4단 · 양옆 여백 20 · 홈 16",
+    "columns": 4,
+    "margin": 20,
+    "gutter": 16,
+    "alignment": "STRETCH"
+  },
+  {
+    "name": "Layout/Tablet · Fold · 8 col",
+    "description": "Tablet · Fold: 8단 · 양옆 여백 24 · 홈 16",
+    "columns": 8,
+    "margin": 24,
+    "gutter": 16,
+    "alignment": "STRETCH"
+  },
+  {
+    "name": "Layout/Web · 12 col",
+    "description": "Web: 12단 · 양옆 여백 40 · 홈 24",
+    "columns": 12,
+    "margin": 40,
+    "gutter": 24,
+    "alignment": "STRETCH"
+  }
+]

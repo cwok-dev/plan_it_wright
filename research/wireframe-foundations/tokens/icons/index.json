@@ -1,0 +1,641 @@
+{
+  "size": 24,
+  "stroke": 2,
+  "color": "currentColor (Figma: {icon.default})",
+  "count": {
+    "line": 105,
+    "fill": 105
+  },
+  "icons": [
+    {
+      "name": "Placeholder",
+      "file": "placeholder.svg",
+      "line": "Icon/Line/Placeholder",
+      "fill": "Icon/Fill/Placeholder"
+    },
+    {
+      "name": "Chevron Left",
+      "file": "chevron-left.svg",
+      "line": "Icon/Line/Chevron Left",
+      "fill": "Icon/Fill/Chevron Left"
+    },
+    {
+      "name": "Chevron Right",
+      "file": "chevron-right.svg",
+      "line": "Icon/Line/Chevron Right",
+      "fill": "Icon/Fill/Chevron Right"
+    },
+    {
+      "name": "Chevron Down",
+      "file": "chevron-down.svg",
+      "line": "Icon/Line/Chevron Down",
+      "fill": "Icon/Fill/Chevron Down"
+    },
+    {
+      "name": "Chevron Up",
+      "file": "chevron-up.svg",
+      "line": "Icon/Line/Chevron Up",
+      "fill": "Icon/Fill/Chevron Up"
+    },
+    {
+      "name": "Arrow Left",
+      "file": "arrow-left.svg",
+      "line": "Icon/Line/Arrow Left",
+      "fill": "Icon/Fill/Arrow Left"
+    },
+    {
+      "name": "Close",
+      "file": "close.svg",
+      "line": "Icon/Line/Close",
+      "fill": "Icon/Fill/Close"
+    },
+    {
+      "name": "Search",
+      "file": "search.svg",
+      "line": "Icon/Line/Search",
+      "fill": "Icon/Fill/Search"
+    },
+    {
+      "name": "Menu",
+      "file": "menu.svg",
+      "line": "Icon/Line/Menu",
+      "fill": "Icon/Fill/Menu"
+    },
+    {
+      "name": "More Vertical",
+      "file": "more-vertical.svg",
+      "line": "Icon/Line/More Vertical",
+      "fill": "Icon/Fill/More Vertical"
+    },
+    {
+      "name": "More Horizontal",
+      "file": "more-horizontal.svg",
+      "line": "Icon/Line/More Horizontal",
+      "fill": "Icon/Fill/More Horizontal"
+    },
+    {
+      "name": "Plus",
+      "file": "plus.svg",
+      "line": "Icon/Line/Plus",
+      "fill": "Icon/Fill/Plus"
+    },
+    {
+      "name": "Minus",
+      "file": "minus.svg",
+      "line": "Icon/Line/Minus",
+      "fill": "Icon/Fill/Minus"
+    },
+    {
+      "name": "Check",
+      "file": "check.svg",
+      "line": "Icon/Line/Check",
+      "fill": "Icon/Fill/Check"
+    },
+    {
+      "name": "Info",
+      "file": "info.svg",
+      "line": "Icon/Line/Info",
+      "fill": "Icon/Fill/Info"
+    },
+    {
+      "name": "Warning",
+      "file": "warning.svg",
+      "line": "Icon/Line/Warning",
+      "fill": "Icon/Fill/Warning"
+    },
+    {
+      "name": "Help",
+      "file": "help.svg",
+      "line": "Icon/Line/Help",
+      "fill": "Icon/Fill/Help"
+    },
+    {
+      "name": "Home",
+      "file": "home.svg",
+      "line": "Icon/Line/Home",
+      "fill": "Icon/Fill/Home"
+    },
+    {
+      "name": "User",
+      "file": "user.svg",
+      "line": "Icon/Line/User",
+      "fill": "Icon/Fill/User"
+    },
+    {
+      "name": "Bell",
+      "file": "bell.svg",
+      "line": "Icon/Line/Bell",
+      "fill": "Icon/Fill/Bell"
+    },
+    {
+      "name": "Heart",
+      "file": "heart.svg",
+      "line": "Icon/Line/Heart",
+      "fill": "Icon/Fill/Heart"
+    },
+    {
+      "name": "Calendar",
+      "file": "calendar.svg",
+      "line": "Icon/Line/Calendar",
+      "fill": "Icon/Fill/Calendar"
+    },
+    {
+      "name": "Clock",
+      "file": "clock.svg",
+      "line": "Icon/Line/Clock",
+      "fill": "Icon/Fill/Clock"
+    },
+    {
+      "name": "Image",
+      "file": "image.svg",
+      "line": "Icon/Line/Image",
+      "fill": "Icon/Fill/Image"
+    },
+    {
+      "name": "Upload",
+      "file": "upload.svg",
+      "line": "Icon/Line/Upload",
+      "fill": "Icon/Fill/Upload"
+    },
+    {
+      "name": "Filter",
+      "file": "filter.svg",
+      "line": "Icon/Line/Filter",
+      "fill": "Icon/Fill/Filter"
+    },
+    {
+      "name": "Share",
+      "file": "share.svg",
+      "line": "Icon/Line/Share",
+      "fill": "Icon/Fill/Share"
+    },
+    {
+      "name": "Eye",
+      "file": "eye.svg",
+      "line": "Icon/Line/Eye",
+      "fill": "Icon/Fill/Eye"
+    },
+    {
+      "name": "Eye Off",
+      "file": "eye-off.svg",
+      "line": "Icon/Line/Eye Off",
+      "fill": "Icon/Fill/Eye Off"
+    },
+    {
+      "name": "Play",
+      "file": "play.svg",
+      "line": "Icon/Line/Play",
+      "fill": "Icon/Fill/Play"
+    },
+    {
+      "name": "Refresh",
+      "file": "refresh.svg",
+      "line": "Icon/Line/Refresh",
+      "fill": "Icon/Fill/Refresh"
+    },
+    {
+      "name": "Edit",
+      "file": "edit.svg",
+      "line": "Icon/Line/Edit",
+      "fill": "Icon/Fill/Edit"
+    },
+    {
+      "name": "Trash",
+      "file": "trash.svg",
+      "line": "Icon/Line/Trash",
+      "fill": "Icon/Fill/Trash"
+    },
+    {
+      "name": "External",
+      "file": "external.svg",
+      "line": "Icon/Line/External",
+      "fill": "Icon/Fill/External"
+    },
+    {
+      "name": "Lock",
+      "file": "lock.svg",
+      "line": "Icon/Line/Lock",
+      "fill": "Icon/Fill/Lock"
+    },
+    {
+      "name": "Arrow Right",
+      "file": "arrow-right.svg",
+      "line": "Icon/Line/Arrow Right",
+      "fill": "Icon/Fill/Arrow Right"
+    },
+    {
+      "name": "Arrow Up",
+      "file": "arrow-up.svg",
+      "line": "Icon/Line/Arrow Up",
+      "fill": "Icon/Fill/Arrow Up"
+    },
+    {
+      "name": "Arrow Down",
+      "file": "arrow-down.svg",
+      "line": "Icon/Line/Arrow Down",
+      "fill": "Icon/Fill/Arrow Down"
+    },
+    {
+      "name": "Download",
+      "file": "download.svg",
+      "line": "Icon/Line/Download",
+      "fill": "Icon/Fill/Download"
+    },
+    {
+      "name": "Copy",
+      "file": "copy.svg",
+      "line": "Icon/Line/Copy",
+      "fill": "Icon/Fill/Copy"
+    },
+    {
+      "name": "Link",
+      "file": "link.svg",
+      "line": "Icon/Line/Link",
+      "fill": "Icon/Fill/Link"
+    },
+    {
+      "name": "Send",
+      "file": "send.svg",
+      "line": "Icon/Line/Send",
+      "fill": "Icon/Fill/Send"
+    },
+    {
+      "name": "Settings",
+      "file": "settings.svg",
+      "line": "Icon/Line/Settings",
+      "fill": "Icon/Fill/Settings"
+    },
+    {
+      "name": "Sliders",
+      "file": "sliders.svg",
+      "line": "Icon/Line/Sliders",
+      "fill": "Icon/Fill/Sliders"
+    },
+    {
+      "name": "Logout",
+      "file": "logout.svg",
+      "line": "Icon/Line/Logout",
+      "fill": "Icon/Fill/Logout"
+    },
+    {
+      "name": "Login",
+      "file": "login.svg",
+      "line": "Icon/Line/Login",
+      "fill": "Icon/Fill/Login"
+    },
+    {
+      "name": "Sort",
+      "file": "sort.svg",
+      "line": "Icon/Line/Sort",
+      "fill": "Icon/Fill/Sort"
+    },
+    {
+      "name": "List",
+      "file": "list.svg",
+      "line": "Icon/Line/List",
+      "fill": "Icon/Fill/List"
+    },
+    {
+      "name": "Grid",
+      "file": "grid.svg",
+      "line": "Icon/Line/Grid",
+      "fill": "Icon/Fill/Grid"
+    },
+    {
+      "name": "Expand",
+      "file": "expand.svg",
+      "line": "Icon/Line/Expand",
+      "fill": "Icon/Fill/Expand"
+    },
+    {
+      "name": "Grip",
+      "file": "grip.svg",
+      "line": "Icon/Line/Grip",
+      "fill": "Icon/Fill/Grip"
+    },
+    {
+      "name": "Undo",
+      "file": "undo.svg",
+      "line": "Icon/Line/Undo",
+      "fill": "Icon/Fill/Undo"
+    },
+    {
+      "name": "Redo",
+      "file": "redo.svg",
+      "line": "Icon/Line/Redo",
+      "fill": "Icon/Fill/Redo"
+    },
+    {
+      "name": "Zoom In",
+      "file": "zoom-in.svg",
+      "line": "Icon/Line/Zoom In",
+      "fill": "Icon/Fill/Zoom In"
+    },
+    {
+      "name": "Zoom Out",
+      "file": "zoom-out.svg",
+      "line": "Icon/Line/Zoom Out",
+      "fill": "Icon/Fill/Zoom Out"
+    },
+    {
+      "name": "Check Circle",
+      "file": "check-circle.svg",
+      "line": "Icon/Line/Check Circle",
+      "fill": "Icon/Fill/Check Circle"
+    },
+    {
+      "name": "Close Circle",
+      "file": "close-circle.svg",
+      "line": "Icon/Line/Close Circle",
+      "fill": "Icon/Fill/Close Circle"
+    },
+    {
+      "name": "Plus Circle",
+      "file": "plus-circle.svg",
+      "line": "Icon/Line/Plus Circle",
+      "fill": "Icon/Fill/Plus Circle"
+    },
+    {
+      "name": "Minus Circle",
+      "file": "minus-circle.svg",
+      "line": "Icon/Line/Minus Circle",
+      "fill": "Icon/Fill/Minus Circle"
+    },
+    {
+      "name": "Alert Triangle",
+      "file": "alert-triangle.svg",
+      "line": "Icon/Line/Alert Triangle",
+      "fill": "Icon/Fill/Alert Triangle"
+    },
+    {
+      "name": "Pause",
+      "file": "pause.svg",
+      "line": "Icon/Line/Pause",
+      "fill": "Icon/Fill/Pause"
+    },
+    {
+      "name": "Stop",
+      "file": "stop.svg",
+      "line": "Icon/Line/Stop",
+      "fill": "Icon/Fill/Stop"
+    },
+    {
+      "name": "Mic",
+      "file": "mic.svg",
+      "line": "Icon/Line/Mic",
+      "fill": "Icon/Fill/Mic"
+    },
+    {
+      "name": "Mic Off",
+      "file": "mic-off.svg",
+      "line": "Icon/Line/Mic Off",
+      "fill": "Icon/Fill/Mic Off"
+    },
+    {
+      "name": "Volume",
+      "file": "volume.svg",
+      "line": "Icon/Line/Volume",
+      "fill": "Icon/Fill/Volume"
+    },
+    {
+      "name": "Volume Off",
+      "file": "volume-off.svg",
+      "line": "Icon/Line/Volume Off",
+      "fill": "Icon/Fill/Volume Off"
+    },
+    {
+      "name": "Video",
+      "file": "video.svg",
+      "line": "Icon/Line/Video",
+      "fill": "Icon/Fill/Video"
+    },
+    {
+      "name": "Video Off",
+      "file": "video-off.svg",
+      "line": "Icon/Line/Video Off",
+      "fill": "Icon/Fill/Video Off"
+    },
+    {
+      "name": "Bell Off",
+      "file": "bell-off.svg",
+      "line": "Icon/Line/Bell Off",
+      "fill": "Icon/Fill/Bell Off"
+    },
+    {
+      "name": "Lock Open",
+      "file": "lock-open.svg",
+      "line": "Icon/Line/Lock Open",
+      "fill": "Icon/Fill/Lock Open"
+    },
+    {
+      "name": "Mail",
+      "file": "mail.svg",
+      "line": "Icon/Line/Mail",
+      "fill": "Icon/Fill/Mail"
+    },
+    {
+      "name": "Chat",
+      "file": "chat.svg",
+      "line": "Icon/Line/Chat",
+      "fill": "Icon/Fill/Chat"
+    },
+    {
+      "name": "Phone",
+      "file": "phone.svg",
+      "line": "Icon/Line/Phone",
+      "fill": "Icon/Fill/Phone"
+    },
+    {
+      "name": "Mobile",
+      "file": "mobile.svg",
+      "line": "Icon/Line/Mobile",
+      "fill": "Icon/Fill/Mobile"
+    },
+    {
+      "name": "Camera",
+      "file": "camera.svg",
+      "line": "Icon/Line/Camera",
+      "fill": "Icon/Fill/Camera"
+    },
+    {
+      "name": "File",
+      "file": "file.svg",
+      "line": "Icon/Line/File",
+      "fill": "Icon/Fill/File"
+    },
+    {
+      "name": "File Text",
+      "file": "file-text.svg",
+      "line": "Icon/Line/File Text",
+      "fill": "Icon/Fill/File Text"
+    },
+    {
+      "name": "Folder",
+      "file": "folder.svg",
+      "line": "Icon/Line/Folder",
+      "fill": "Icon/Fill/Folder"
+    },
+    {
+      "name": "Paperclip",
+      "file": "paperclip.svg",
+      "line": "Icon/Line/Paperclip",
+      "fill": "Icon/Fill/Paperclip"
+    },
+    {
+      "name": "Print",
+      "file": "print.svg",
+      "line": "Icon/Line/Print",
+      "fill": "Icon/Fill/Print"
+    },
+    {
+      "name": "Star",
+      "file": "star.svg",
+      "line": "Icon/Line/Star",
+      "fill": "Icon/Fill/Star"
+    },
+    {
+      "name": "Bookmark",
+      "file": "bookmark.svg",
+      "line": "Icon/Line/Bookmark",
+      "fill": "Icon/Fill/Bookmark"
+    },
+    {
+      "name": "Pin",
+      "file": "pin.svg",
+      "line": "Icon/Line/Pin",
+      "fill": "Icon/Fill/Pin"
+    },
+    {
+      "name": "Map Pin",
+      "file": "map-pin.svg",
+      "line": "Icon/Line/Map Pin",
+      "fill": "Icon/Fill/Map Pin"
+    },
+    {
+      "name": "Globe",
+      "file": "globe.svg",
+      "line": "Icon/Line/Globe",
+      "fill": "Icon/Fill/Globe"
+    },
+    {
+      "name": "Building",
+      "file": "building.svg",
+      "line": "Icon/Line/Building",
+      "fill": "Icon/Fill/Building"
+    },
+    {
+      "name": "Car",
+      "file": "car.svg",
+      "line": "Icon/Line/Car",
+      "fill": "Icon/Fill/Car"
+    },
+    {
+      "name": "Users",
+      "file": "users.svg",
+      "line": "Icon/Line/Users",
+      "fill": "Icon/Fill/Users"
+    },
+    {
+      "name": "Cart",
+      "file": "cart.svg",
+      "line": "Icon/Line/Cart",
+      "fill": "Icon/Fill/Cart"
+    },
+    {
+      "name": "Credit Card",
+      "file": "credit-card.svg",
+      "line": "Icon/Line/Credit Card",
+      "fill": "Icon/Fill/Credit Card"
+    },
+    {
+      "name": "Wallet",
+      "file": "wallet.svg",
+      "line": "Icon/Line/Wallet",
+      "fill": "Icon/Fill/Wallet"
+    },
+    {
+      "name": "Receipt",
+      "file": "receipt.svg",
+      "line": "Icon/Line/Receipt",
+      "fill": "Icon/Fill/Receipt"
+    },
+    {
+      "name": "Tag",
+      "file": "tag.svg",
+      "line": "Icon/Line/Tag",
+      "fill": "Icon/Fill/Tag"
+    },
+    {
+      "name": "Shield",
+      "file": "shield.svg",
+      "line": "Icon/Line/Shield",
+      "fill": "Icon/Fill/Shield"
+    },
+    {
+      "name": "QR Code",
+      "file": "qr-code.svg",
+      "line": "Icon/Line/QR Code",
+      "fill": "Icon/Fill/QR Code"
+    },
+    {
+      "name": "Folder Open",
+      "file": "folder-open.svg",
+      "line": "Icon/Line/Folder Open",
+      "fill": "Icon/Fill/Folder Open"
+    },
+    {
+      "name": "Save",
+      "file": "save.svg",
+      "line": "Icon/Line/Save",
+      "fill": "Icon/Fill/Save"
+    },
+    {
+      "name": "Backspace",
+      "file": "backspace.svg",
+      "line": "Icon/Line/Backspace",
+      "fill": "Icon/Fill/Backspace"
+    },
+    {
+      "name": "Restaurant",
+      "file": "restaurant.svg",
+      "line": "Icon/Line/Restaurant",
+      "fill": "Icon/Fill/Restaurant"
+    },
+    {
+      "name": "Coffee",
+      "file": "coffee.svg",
+      "line": "Icon/Line/Coffee",
+      "fill": "Icon/Fill/Coffee"
+    },
+    {
+      "name": "Toilet Paper",
+      "file": "toilet-paper.svg",
+      "line": "Icon/Line/Toilet Paper",
+      "fill": "Icon/Fill/Toilet Paper"
+    },
+    {
+      "name": "Toilet",
+      "file": "toilet.svg",
+      "line": "Icon/Line/Toilet",
+      "fill": "Icon/Fill/Toilet"
+    },
+    {
+      "name": "Mask",
+      "file": "mask.svg",
+      "line": "Icon/Line/Mask",
+      "fill": "Icon/Fill/Mask"
+    },
+    {
+      "name": "Hospital",
+      "file": "hospital.svg",
+      "line": "Icon/Line/Hospital",
+      "fill": "Icon/Fill/Hospital"
+    },
+    {
+      "name": "Bank",
+      "file": "bank.svg",
+      "line": "Icon/Line/Bank",
+      "fill": "Icon/Fill/Bank"
+    }
+  ]
+}

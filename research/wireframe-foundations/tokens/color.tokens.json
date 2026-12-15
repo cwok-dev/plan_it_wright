@@ -1,0 +1,444 @@
+{
+  "gray": {
+    "0": {
+      "$type": "color",
+      "$value": "#ffffff"
+    },
+    "50": {
+      "$type": "color",
+      "$value": "#f7f7f8"
+    },
+    "100": {
+      "$type": "color",
+      "$value": "#efeff1"
+    },
+    "200": {
+      "$type": "color",
+      "$value": "#e1e2e5"
+    },
+    "300": {
+      "$type": "color",
+      "$value": "#c9cbd0"
+    },
+    "400": {
+      "$type": "color",
+      "$value": "#a3a6ad"
+    },
+    "500": {
+      "$type": "color",
+      "$value": "#7d8089"
+    },
+    "600": {
+      "$type": "color",
+      "$value": "#5c5f68"
+    },
+    "700": {
+      "$type": "color",
+      "$value": "#43464e"
+    },
+    "800": {
+      "$type": "color",
+      "$value": "#2c2e34"
+    },
+    "900": {
+      "$type": "color",
+      "$value": "#1a1b1f"
+    },
+    "1000": {
+      "$type": "color",
+      "$value": "#000000"
+    }
+  },
+  "red": {
+    "50": {
+      "$type": "color",
+      "$value": "#fff1f1"
+    },
+    "100": {
+      "$type": "color",
+      "$value": "#ffe0e0"
+    },
+    "200": {
+      "$type": "color",
+      "$value": "#ffc1c1"
+    },
+    "300": {
+      "$type": "color",
+      "$value": "#ff9393"
+    },
+    "400": {
+      "$type": "color",
+      "$value": "#fa5f5f"
+    },
+    "500": {
+      "$type": "color",
+      "$value": "#e53935"
+    },
+    "600": {
+      "$type": "color",
+      "$value": "#c62828"
+    },
+    "700": {
+      "$type": "color",
+      "$value": "#a11f1f"
+    },
+    "800": {
+      "$type": "color",
+      "$value": "#7a1818"
+    },
+    "900": {
+      "$type": "color",
+      "$value": "#561212"
+    }
+  },
+  "black": {
+    "alpha-50": {
+      "$type": "color",
+      "$value": "#00000080"
+    }
+  },
+  "bg": {
+    "page": {
+      "$type": "color",
+      "$value": "{gray.0}",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ]
+        }
+      }
+    },
+    "subtle": {
+      "$type": "color",
+      "$value": "{gray.50}",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ]
+        }
+      }
+    },
+    "muted": {
+      "$type": "color",
+      "$value": "{gray.100}",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ]
+        }
+      }
+    },
+    "strong": {
+      "$type": "color",
+      "$value": "{gray.200}",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ]
+        }
+      }
+    },
+    "placeholder": {
+      "$type": "color",
+      "$value": "{gray.300}",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ]
+        }
+      }
+    },
+    "inverse": {
+      "$type": "color",
+      "$value": "{gray.900}",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ]
+        }
+      }
+    },
+    "disabled": {
+      "$type": "color",
+      "$value": "{gray.100}",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ]
+        }
+      }
+    },
+    "point": {
+      "$type": "color",
+      "$value": "{gray.900}",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ]
+        }
+      }
+    },
+    "point-subtle": {
+      "$type": "color",
+      "$value": "{gray.100}",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ]
+        }
+      }
+    },
+    "danger": {
+      "$type": "color",
+      "$value": "{red.500}",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ]
+        }
+      }
+    },
+    "danger-subtle": {
+      "$type": "color",
+      "$value": "{red.50}",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ]
+        }
+      }
+    },
+    "dim": {
+      "$type": "color",
+      "$value": "{black.alpha-50}",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ]
+        }
+      }
+    }
+  },
+  "text": {
+    "primary": {
+      "$type": "color",
+      "$value": "{gray.900}",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "TEXT_FILL"
+          ]
+        }
+      }
+    },
+    "secondary": {
+      "$type": "color",
+      "$value": "{gray.600}",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "TEXT_FILL"
+          ]
+        }
+      }
+    },
+    "tertiary": {
+      "$type": "color",
+      "$value": "{gray.500}",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "TEXT_FILL"
+          ]
+        }
+      }
+    },
+    "disabled": {
+      "$type": "color",
+      "$value": "{gray.400}",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "TEXT_FILL"
+          ]
+        }
+      }
+    },
+    "inverse": {
+      "$type": "color",
+      "$value": "{gray.0}",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "TEXT_FILL"
+          ]
+        }
+      }
+    },
+    "point": {
+      "$type": "color",
+      "$value": "{gray.900}",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "TEXT_FILL"
+          ]
+        }
+      }
+    },
+    "danger": {
+      "$type": "color",
+      "$value": "{red.600}",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "TEXT_FILL"
+          ]
+        }
+      }
+    }
+  },
+  "border": {
+    "default": {
+      "$type": "color",
+      "$value": "{gray.200}",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "STROKE_COLOR"
+          ]
+        }
+      }
+    },
+    "strong": {
+      "$type": "color",
+      "$value": "{gray.400}",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "STROKE_COLOR"
+          ]
+        }
+      }
+    },
+    "focus": {
+      "$type": "color",
+      "$value": "{gray.900}",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "STROKE_COLOR"
+          ]
+        }
+      }
+    },
+    "point": {
+      "$type": "color",
+      "$value": "{gray.900}",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "STROKE_COLOR"
+          ]
+        }
+      }
+    },
+    "danger": {
+      "$type": "color",
+      "$value": "{red.500}",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "STROKE_COLOR"
+          ]
+        }
+      }
+    }
+  },
+  "icon": {
+    "default": {
+      "$type": "color",
+      "$value": "{gray.700}",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ]
+        }
+      }
+    },
+    "subtle": {
+      "$type": "color",
+      "$value": "{gray.400}",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ]
+        }
+      }
+    },
+    "inverse": {
+      "$type": "color",
+      "$value": "{gray.0}",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ]
+        }
+      }
+    },
+    "point": {
+      "$type": "color",
+      "$value": "{gray.900}",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ]
+        }
+      }
+    },
+    "danger": {
+      "$type": "color",
+      "$value": "{red.500}",
+      "$extensions": {
+        "com.figma": {
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ]
+        }
+      }
+    }
+  }
+}

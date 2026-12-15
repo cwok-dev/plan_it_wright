@@ -1,0 +1,2708 @@
+{
+  "page": "2 영역 · OS",
+  "count": 7,
+  "components": [
+    {
+      "type": "COMPONENT",
+      "name": "Status bar",
+      "id": "5:9",
+      "desc": "상태바 — 화면 맨 위 시간·배터리 줄. 프레임 기본 부품 / 가르는 기준: —",
+      "tree": {
+        "t": "COMPONENT",
+        "n": "Status bar",
+        "w": 360,
+        "h": 44,
+        "var": {
+          "paddingLeft": "space/20",
+          "paddingTop": "space/0",
+          "paddingRight": "space/20",
+          "paddingBottom": "space/0"
+        },
+        "lay": {
+          "m": "HORIZONTAL",
+          "pad": [
+            0,
+            20,
+            0,
+            20
+          ],
+          "gap": 0,
+          "main": "SPACE_BETWEEN",
+          "cross": "CENTER",
+          "sz": [
+            "FIXED",
+            "FIXED"
+          ]
+        },
+        "fill": [
+          "$bg/page"
+        ],
+        "ch": [
+          {
+            "t": "TEXT",
+            "n": "9:41",
+            "w": 24,
+            "h": 16,
+            "sz": [
+              "HUG",
+              "HUG"
+            ],
+            "fill": [
+              "$text/primary"
+            ],
+            "txt": "9:41",
+            "ts": "Caption/Medium"
+          },
+          {
+            "t": "FRAME",
+            "n": "frame",
+            "w": 60,
+            "h": 10,
+            "var": {
+              "itemSpacing": "space/4"
+            },
+            "lay": {
+              "m": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "MIN",
+              "cross": "CENTER",
+              "sz": [
+                "HUG",
+                "HUG"
+              ]
+            },
+            "ch": [
+              {
+                "t": "RECTANGLE",
+                "n": "Rectangle",
+                "w": 16,
+                "h": 10,
+                "sz": [
+                  "FIXED",
+                  "FIXED"
+                ],
+                "r": 2,
+                "fill": [
+                  "$icon/default"
+                ]
+              },
+              {
+                "t": "RECTANGLE",
+                "n": "Rectangle",
+                "w": 14,
+                "h": 10,
+                "sz": [
+                  "FIXED",
+                  "FIXED"
+                ],
+                "r": 2,
+                "fill": [
+                  "$icon/default"
+                ]
+              },
+              {
+                "t": "RECTANGLE",
+                "n": "Rectangle",
+                "w": 22,
+                "h": 10,
+                "sz": [
+                  "FIXED",
+                  "FIXED"
+                ],
+                "r": 2,
+                "fill": [
+                  "$icon/default"
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "COMPONENT_SET",
+      "name": "Divider",
+      "id": "5:23",
+      "desc": "구분선 — 내용 구획을 나눈다. 세기 3단: 그룹 안 짧은 선 / 그룹 사이 전체 선 / 두꺼운 간격 / 가르는 기준: —",
+      "props": {
+        "Type": {
+          "type": "VARIANT",
+          "def": "Inset",
+          "opts": [
+            "Inset",
+            "Full",
+            "Thick"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "t": "COMPONENT",
+          "n": "Type=Inset",
+          "w": 360,
+          "h": 1,
+          "var": {
+            "paddingLeft": "space/16",
+            "paddingTop": "space/0",
+            "paddingRight": "space/16",
+            "paddingBottom": "space/0"
+          },
+          "lay": {
+            "m": "HORIZONTAL",
+            "pad": [
+              0,
+              16,
+              0,
+              16
+            ],
+            "gap": 0,
+            "main": "MIN",
+            "cross": "MIN",
+            "sz": [
+              "HUG",
+              "HUG"
+            ]
+          },
+          "ch": [
+            {
+              "t": "RECTANGLE",
+              "n": "Rectangle",
+              "w": 328,
+              "h": 1,
+              "sz": [
+                "FILL",
+                "FIXED"
+              ],
+              "fill": [
+                "$border/default"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "COMPONENT",
+          "n": "Type=Full",
+          "w": 360,
+          "h": 1,
+          "lay": {
+            "m": "HORIZONTAL",
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "gap": 0,
+            "main": "MIN",
+            "cross": "MIN",
+            "sz": [
+              "HUG",
+              "HUG"
+            ]
+          },
+          "ch": [
+            {
+              "t": "RECTANGLE",
+              "n": "Rectangle",
+              "w": 360,
+              "h": 1,
+              "sz": [
+                "FILL",
+                "FIXED"
+              ],
+              "fill": [
+                "$border/default"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "COMPONENT",
+          "n": "Type=Thick",
+          "w": 360,
+          "h": 8,
+          "lay": {
+            "m": "HORIZONTAL",
+            "pad": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "gap": 0,
+            "main": "MIN",
+            "cross": "MIN",
+            "sz": [
+              "HUG",
+              "HUG"
+            ]
+          },
+          "ch": [
+            {
+              "t": "RECTANGLE",
+              "n": "Rectangle",
+              "w": 360,
+              "h": 8,
+              "sz": [
+                "FILL",
+                "FIXED"
+              ],
+              "fill": [
+                "$bg/muted"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "COMPONENT",
+      "name": "Header (GNB)",
+      "id": "5:39",
+      "desc": "헤더 — 웹 상단에 로고·주 메뉴·검색·유틸리티 링크를 둔다 / 가르는 기준: 앱에서는 App bar",
+      "tree": {
+        "t": "COMPONENT",
+        "n": "Header (GNB)",
+        "w": 1280,
+        "h": 72,
+        "var": {
+          "paddingLeft": "space/40",
+          "paddingTop": "space/0",
+          "paddingRight": "space/40",
+          "paddingBottom": "space/0"
+        },
+        "lay": {
+          "m": "HORIZONTAL",
+          "pad": [
+            0,
+            40,
+            0,
+            40
+          ],
+          "gap": 0,
+          "main": "SPACE_BETWEEN",
+          "cross": "CENTER",
+          "sz": [
+            "FIXED",
+            "FIXED"
+          ]
+        },
+        "fill": [
+          "$bg/page"
+        ],
+        "stroke": [
+          "$border/default"
+        ],
+        "sw": "mixed",
+        "ch": [
+          {
+            "t": "FRAME",
+            "n": "frame",
+            "w": 469,
+            "h": 32,
+            "var": {
+              "itemSpacing": "space/48"
+            },
+            "lay": {
+              "m": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 48,
+              "main": "MIN",
+              "cross": "CENTER",
+              "sz": [
+                "HUG",
+                "HUG"
+              ]
+            },
+            "ch": [
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 49,
+                "h": 32,
+                "var": {
+                  "paddingLeft": "space/12",
+                  "paddingRight": "space/12",
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    6,
+                    12,
+                    6,
+                    12
+                  ],
+                  "gap": 0,
+                  "main": "MIN",
+                  "cross": "MIN",
+                  "sz": [
+                    "HUG",
+                    "HUG"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/strong"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "로고",
+                    "w": 25,
+                    "h": 20,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/secondary"
+                    ],
+                    "txt": "로고",
+                    "ts": "Label/Medium"
+                  }
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 372,
+                "h": 26,
+                "var": {
+                  "itemSpacing": "space/32"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 32,
+                  "main": "MIN",
+                  "cross": "MIN",
+                  "sz": [
+                    "HUG",
+                    "HUG"
+                  ]
+                },
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "서비스 소개",
+                    "w": 73,
+                    "h": 26,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "서비스 소개",
+                    "ts": "Body 1/SemiBold"
+                  },
+                  {
+                    "t": "TEXT",
+                    "n": "공지사항",
+                    "w": 56,
+                    "h": 26,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "공지사항",
+                    "ts": "Body 1/SemiBold"
+                  },
+                  {
+                    "t": "TEXT",
+                    "n": "자주 묻는 질문",
+                    "w": 91,
+                    "h": 26,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "자주 묻는 질문",
+                    "ts": "Body 1/SemiBold"
+                  },
+                  {
+                    "t": "TEXT",
+                    "n": "고객센터",
+                    "w": 56,
+                    "h": 26,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "고객센터",
+                    "ts": "Body 1/SemiBold"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "FRAME",
+            "n": "frame",
+            "w": 150,
+            "h": 24,
+            "var": {
+              "itemSpacing": "space/20"
+            },
+            "lay": {
+              "m": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 20,
+              "main": "MIN",
+              "cross": "CENTER",
+              "sz": [
+                "HUG",
+                "HUG"
+              ]
+            },
+            "ch": [
+              {
+                "t": "INSTANCE",
+                "n": "Icon/Line/Search",
+                "w": 24,
+                "h": 24,
+                "var": {
+                  "width": "icon-size/lg",
+                  "height": "icon-size/lg"
+                },
+                "sz": [
+                  "FIXED",
+                  "FIXED"
+                ],
+                "of": "Icon/Line/Search"
+              },
+              {
+                "t": "TEXT",
+                "n": "로그인",
+                "w": 37,
+                "h": 22,
+                "sz": [
+                  "HUG",
+                  "HUG"
+                ],
+                "fill": [
+                  "$text/secondary"
+                ],
+                "txt": "로그인",
+                "ts": "Body 2/Regular"
+              },
+              {
+                "t": "TEXT",
+                "n": "회원가입",
+                "w": 49,
+                "h": 22,
+                "sz": [
+                  "HUG",
+                  "HUG"
+                ],
+                "fill": [
+                  "$text/secondary"
+                ],
+                "txt": "회원가입",
+                "ts": "Body 2/Regular"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "COMPONENT",
+      "name": "Footer",
+      "id": "5:50",
+      "desc": "푸터 — 웹 하단에 정책 링크·사업자 정보·연락처·저작권을 모은다 / 가르는 기준: —",
+      "tree": {
+        "t": "COMPONENT",
+        "n": "Footer",
+        "w": 1280,
+        "h": 189,
+        "var": {
+          "itemSpacing": "space/16",
+          "paddingLeft": "space/40",
+          "paddingTop": "space/40",
+          "paddingRight": "space/40",
+          "paddingBottom": "space/40"
+        },
+        "lay": {
+          "m": "VERTICAL",
+          "pad": [
+            40,
+            40,
+            40,
+            40
+          ],
+          "gap": 16,
+          "main": "MIN",
+          "cross": "MIN",
+          "sz": [
+            "FIXED",
+            "HUG"
+          ]
+        },
+        "fill": [
+          "$bg/subtle"
+        ],
+        "stroke": [
+          "$border/default"
+        ],
+        "sw": "mixed",
+        "ch": [
+          {
+            "t": "FRAME",
+            "n": "frame",
+            "w": 316,
+            "h": 22,
+            "var": {
+              "itemSpacing": "space/24"
+            },
+            "lay": {
+              "m": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 24,
+              "main": "MIN",
+              "cross": "MIN",
+              "sz": [
+                "HUG",
+                "HUG"
+              ]
+            },
+            "ch": [
+              {
+                "t": "TEXT",
+                "n": "이용약관",
+                "w": 49,
+                "h": 22,
+                "sz": [
+                  "HUG",
+                  "HUG"
+                ],
+                "fill": [
+                  "$text/primary"
+                ],
+                "txt": "이용약관",
+                "ts": "Body 2/SemiBold"
+              },
+              {
+                "t": "TEXT",
+                "n": "개인정보처리방침",
+                "w": 97,
+                "h": 22,
+                "sz": [
+                  "HUG",
+                  "HUG"
+                ],
+                "fill": [
+                  "$text/primary"
+                ],
+                "txt": "개인정보처리방침",
+                "ts": "Body 2/SemiBold"
+              },
+              {
+                "t": "TEXT",
+                "n": "고객센터",
+                "w": 49,
+                "h": 22,
+                "sz": [
+                  "HUG",
+                  "HUG"
+                ],
+                "fill": [
+                  "$text/primary"
+                ],
+                "txt": "고객센터",
+                "ts": "Body 2/SemiBold"
+              },
+              {
+                "t": "TEXT",
+                "n": "공지사항",
+                "w": 49,
+                "h": 22,
+                "sz": [
+                  "HUG",
+                  "HUG"
+                ],
+                "fill": [
+                  "$text/primary"
+                ],
+                "txt": "공지사항",
+                "ts": "Body 2/SemiBold"
+              }
+            ]
+          },
+          {
+            "t": "TEXT",
+            "n": "(주)회사명 · 대표 홍길동 · 사업자등록번",
+            "w": 358,
+            "h": 36,
+            "sz": [
+              "HUG",
+              "HUG"
+            ],
+            "fill": [
+              "$text/tertiary"
+            ],
+            "txt": "(주)회사명 · 대표 홍길동 · 사업자등록번호 123-45-67890\n서울특별시 중구 세종대로 110 · 고객센터 1588-0000 (평일 09:00–18:00)",
+            "ts": "Caption/Regular"
+          },
+          {
+            "t": "TEXT",
+            "n": "© 2026 회사명. All rights r",
+            "w": 182,
+            "h": 18,
+            "sz": [
+              "HUG",
+              "HUG"
+            ],
+            "fill": [
+              "$text/tertiary"
+            ],
+            "txt": "© 2026 회사명. All rights reserved.",
+            "ts": "Caption/Regular"
+          }
+        ]
+      }
+    },
+    {
+      "type": "COMPONENT",
+      "name": "Keyboard",
+      "id": "5:120",
+      "desc": "키보드 — 입력 중 상태를 그릴 때 화면 아래를 차지하는 OS 키보드 / 가르는 기준: 서비스가 모양을 바꿀 수 없다",
+      "tree": {
+        "t": "COMPONENT",
+        "n": "Keyboard",
+        "w": 360,
+        "h": 232,
+        "var": {
+          "itemSpacing": "space/8",
+          "paddingLeft": "space/4",
+          "paddingTop": "space/8",
+          "paddingRight": "space/4",
+          "paddingBottom": "space/32"
+        },
+        "lay": {
+          "m": "VERTICAL",
+          "pad": [
+            8,
+            4,
+            32,
+            4
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN",
+          "sz": [
+            "HUG",
+            "HUG"
+          ]
+        },
+        "fill": [
+          "$bg/strong"
+        ],
+        "ch": [
+          {
+            "t": "FRAME",
+            "n": "frame",
+            "w": 352,
+            "h": 42,
+            "var": {
+              "itemSpacing": "space/4"
+            },
+            "lay": {
+              "m": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "MIN",
+              "sz": [
+                "FIXED",
+                "HUG"
+              ]
+            },
+            "ch": [
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 31,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "ㅂ",
+                    "w": 14,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "ㅂ",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 31,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "ㅈ",
+                    "w": 14,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "ㅈ",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 31,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "ㄷ",
+                    "w": 14,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "ㄷ",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 31,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "ㄱ",
+                    "w": 14,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "ㄱ",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 31,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "ㅅ",
+                    "w": 14,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "ㅅ",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 31,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "ㅛ",
+                    "w": 14,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "ㅛ",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 31,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "ㅕ",
+                    "w": 14,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "ㅕ",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 31,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "ㅑ",
+                    "w": 14,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "ㅑ",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 31,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "ㅐ",
+                    "w": 14,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "ㅐ",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 31,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "ㅔ",
+                    "w": 14,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "ㅔ",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "FRAME",
+            "n": "frame",
+            "w": 352,
+            "h": 42,
+            "var": {
+              "itemSpacing": "space/4"
+            },
+            "lay": {
+              "m": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "MIN",
+              "sz": [
+                "FIXED",
+                "HUG"
+              ]
+            },
+            "ch": [
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 31,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "ㅁ",
+                    "w": 14,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "ㅁ",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 31,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "ㄴ",
+                    "w": 14,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "ㄴ",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 31,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "ㅇ",
+                    "w": 14,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "ㅇ",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 31,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "ㄹ",
+                    "w": 14,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "ㄹ",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 31,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "ㅎ",
+                    "w": 14,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "ㅎ",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 31,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "ㅗ",
+                    "w": 14,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "ㅗ",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 31,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "ㅓ",
+                    "w": 14,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "ㅓ",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 31,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "ㅏ",
+                    "w": 14,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "ㅏ",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 31,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "ㅣ",
+                    "w": 14,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "ㅣ",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "FRAME",
+            "n": "frame",
+            "w": 352,
+            "h": 42,
+            "var": {
+              "itemSpacing": "space/4"
+            },
+            "lay": {
+              "m": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "MIN",
+              "sz": [
+                "FIXED",
+                "HUG"
+              ]
+            },
+            "ch": [
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 44,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "⇧",
+                    "w": 16,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "⇧",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 31,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "ㅋ",
+                    "w": 14,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "ㅋ",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 31,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "ㅌ",
+                    "w": 14,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "ㅌ",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 31,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "ㅊ",
+                    "w": 14,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "ㅊ",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 31,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "ㅍ",
+                    "w": 14,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "ㅍ",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 31,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "ㅠ",
+                    "w": 14,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "ㅠ",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 31,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "ㅜ",
+                    "w": 14,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "ㅜ",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 31,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "ㅡ",
+                    "w": 14,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "ㅡ",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 44,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "⌫",
+                    "w": 19,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "⌫",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "t": "FRAME",
+            "n": "frame",
+            "w": 352,
+            "h": 42,
+            "var": {
+              "itemSpacing": "space/4"
+            },
+            "lay": {
+              "m": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "MIN",
+              "sz": [
+                "FIXED",
+                "HUG"
+              ]
+            },
+            "ch": [
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 72,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "123",
+                    "w": 27,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "123",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 180,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "스페이스",
+                    "w": 56,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "스페이스",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              },
+              {
+                "t": "FRAME",
+                "n": "frame",
+                "w": 88,
+                "h": 42,
+                "var": {
+                  "topLeftRadius": "radius/4",
+                  "topRightRadius": "radius/4",
+                  "bottomLeftRadius": "radius/4",
+                  "bottomRightRadius": "radius/4"
+                },
+                "lay": {
+                  "m": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER",
+                  "sz": [
+                    "FIXED",
+                    "FIXED"
+                  ]
+                },
+                "r": 4,
+                "fill": [
+                  "$bg/page"
+                ],
+                "ch": [
+                  {
+                    "t": "TEXT",
+                    "n": "완료",
+                    "w": 28,
+                    "h": 24,
+                    "sz": [
+                      "HUG",
+                      "HUG"
+                    ],
+                    "fill": [
+                      "$text/primary"
+                    ],
+                    "txt": "완료",
+                    "ts": "Body 1/Regular"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "COMPONENT",
+      "name": "Permission request",
+      "id": "5:133",
+      "desc": "권한 요청 창 — OS가 띄우는 위치·알림·사진 권한 창 / 가르는 기준: 서비스가 모양을 바꿀 수 없다. 서비스가 띄우는 팝업이 아니므로 Confirm과 따로 그린다",
+      "tree": {
+        "t": "COMPONENT",
+        "n": "Permission request",
+        "w": 270,
+        "h": 240,
+        "var": {
+          "topLeftRadius": "radius/12",
+          "topRightRadius": "radius/12",
+          "bottomLeftRadius": "radius/12",
+          "bottomRightRadius": "radius/12"
+        },
+        "lay": {
+          "m": "VERTICAL",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gap": 0,
+          "main": "MIN",
+          "cross": "MIN",
+          "sz": [
+            "HUG",
+            "HUG"
+          ]
+        },
+        "r": 12,
+        "fill": [
+          "$bg/muted"
+        ],
+        "ch": [
+          {
+            "t": "FRAME",
+            "n": "frame",
+            "w": 270,
+            "h": 108,
+            "var": {
+              "itemSpacing": "space/4",
+              "paddingLeft": "space/16",
+              "paddingTop": "space/20",
+              "paddingRight": "space/16",
+              "paddingBottom": "space/20"
+            },
+            "lay": {
+              "m": "VERTICAL",
+              "pad": [
+                20,
+                16,
+                20,
+                16
+              ],
+              "gap": 4,
+              "main": "MIN",
+              "cross": "CENTER",
+              "sz": [
+                "HUG",
+                "HUG"
+              ]
+            },
+            "ch": [
+              {
+                "t": "TEXT",
+                "n": "'서비스명'에서 사용자의 위치에 접근하도록 ",
+                "w": 238,
+                "h": 48,
+                "sz": [
+                  "FIXED",
+                  "HUG"
+                ],
+                "fill": [
+                  "$text/primary"
+                ],
+                "txt": "'서비스명'에서 사용자의 위치에 접근하도록 허용하겠습니까?",
+                "ts": "Body 1/SemiBold",
+                "align": "CENTER"
+              },
+              {
+                "t": "TEXT",
+                "n": "가까운 매장을 찾기 위해 위치 정보를 사용합",
+                "w": 238,
+                "h": 16,
+                "sz": [
+                  "FIXED",
+                  "HUG"
+                ],
+                "fill": [
+                  "$text/secondary"
+                ],
+                "txt": "가까운 매장을 찾기 위해 위치 정보를 사용합니다.",
+                "ts": "Caption/Regular",
+                "align": "CENTER"
+              }
+            ]
+          },
+          {
+            "t": "FRAME",
+            "n": "frame",
+            "w": 270,
+            "h": 44,
+            "lay": {
+              "m": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 0,
+              "main": "CENTER",
+              "cross": "CENTER",
+              "sz": [
+                "FIXED",
+                "FIXED"
+              ]
+            },
+            "stroke": [
+              "$border/default"
+            ],
+            "sw": "mixed",
+            "ch": [
+              {
+                "t": "TEXT",
+                "n": "앱을 사용하는 동안 허용",
+                "w": 151,
+                "h": 24,
+                "sz": [
+                  "HUG",
+                  "HUG"
+                ],
+                "fill": [
+                  "$text/point"
+                ],
+                "txt": "앱을 사용하는 동안 허용",
+                "ts": "Body 1/Regular"
+              }
+            ]
+          },
+          {
+            "t": "FRAME",
+            "n": "frame",
+            "w": 270,
+            "h": 44,
+            "lay": {
+              "m": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 0,
+              "main": "CENTER",
+              "cross": "CENTER",
+              "sz": [
+                "FIXED",
+                "FIXED"
+              ]
+            },
+            "stroke": [
+              "$border/default"
+            ],
+            "sw": "mixed",
+            "ch": [
+              {
+                "t": "TEXT",
+                "n": "한 번 허용",
+                "w": 64,
+                "h": 24,
+                "sz": [
+                  "HUG",
+                  "HUG"
+                ],
+                "fill": [
+                  "$text/point"
+                ],
+                "txt": "한 번 허용",
+                "ts": "Body 1/Regular"
+              }
+            ]
+          },
+          {
+            "t": "FRAME",
+            "n": "frame",
+            "w": 270,
+            "h": 44,
+            "lay": {
+              "m": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 0,
+              "main": "CENTER",
+              "cross": "CENTER",
+              "sz": [
+                "FIXED",
+                "FIXED"
+              ]
+            },
+            "stroke": [
+              "$border/default"
+            ],
+            "sw": "mixed",
+            "ch": [
+              {
+                "t": "TEXT",
+                "n": "허용 안 함",
+                "w": 64,
+                "h": 24,
+                "sz": [
+                  "HUG",
+                  "HUG"
+                ],
+                "fill": [
+                  "$text/point"
+                ],
+                "txt": "허용 안 함",
+                "ts": "Body 1/Regular"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "COMPONENT_SET",
+      "name": "Screen",
+      "id": "22:29",
+      "desc": "화면 틀 — 와이어 한 장의 바탕. 기기마다 단 격자(모바일 4단 · 패드와 폴드 8단 · 웹 12단)와 여백 변수(Layout 모드)가 걸려 있다 — 고령자 친화 앱도 Mobile 틀을 쓰고 글자만 App Senior로 바꾼다",
+      "props": {
+        "Device": {
+          "type": "VARIANT",
+          "def": "Mobile",
+          "opts": [
+            "Mobile",
+            "Tablet · Fold",
+            "Web"
+          ]
+        }
+      },
+      "variants": [
+        {
+          "t": "COMPONENT",
+          "n": "Device=Mobile",
+          "w": 360,
+          "h": 760,
+          "fill": [
+            "$bg/page"
+          ],
+          "stroke": [
+            "$border/default"
+          ],
+          "sw": 1,
+          "ch": [
+            {
+              "t": "TEXT",
+              "n": "Mobile · 360px · 4단 · 여백",
+              "w": 191,
+              "h": 16,
+              "x": 20,
+              "y": 16,
+              "fill": [
+                "$text/tertiary"
+              ],
+              "txt": "Mobile · 360px · 4단 · 여백 20 · 홈 16",
+              "ts": "Caption/Medium"
+            }
+          ]
+        },
+        {
+          "t": "COMPONENT",
+          "n": "Device=Tablet · Fold",
+          "w": 768,
+          "h": 1024,
+          "fill": [
+            "$bg/page"
+          ],
+          "stroke": [
+            "$border/default"
+          ],
+          "sw": 1,
+          "ch": [
+            {
+              "t": "TEXT",
+              "n": "Tablet · Fold · 768px · ",
+              "w": 219,
+              "h": 16,
+              "x": 24,
+              "y": 16,
+              "fill": [
+                "$text/tertiary"
+              ],
+              "txt": "Tablet · Fold · 768px · 8단 · 여백 24 · 홈 16",
+              "ts": "Caption/Medium"
+            }
+          ]
+        },
+        {
+          "t": "COMPONENT",
+          "n": "Device=Web",
+          "w": 1280,
+          "h": 800,
+          "fill": [
+            "$bg/page"
+          ],
+          "stroke": [
+            "$border/default"
+          ],
+          "sw": 1,
+          "ch": [
+            {
+              "t": "TEXT",
+              "n": "Web · 1280px · 12단 · 여백 ",
+              "w": 191,
+              "h": 18,
+              "x": 40,
+              "y": 16,
+              "fill": [
+                "$text/tertiary"
+              ],
+              "txt": "Web · 1280px · 12단 · 여백 40 · 홈 24",
+              "ts": "Caption/Medium"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
